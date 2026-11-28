@@ -1,4 +1,11 @@
 {
+ "558515": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "id": "558515",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
  "558519": {
   "away_goals": 0,
   "home_goals": 3,
@@ -41,6 +48,20 @@
   "settled_at": "2026-11-23T10:38:27Z",
   "status": "final"
  },
+ "558820": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "id": "558820",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "559616": {
+  "away_goals": 0,
+  "home_goals": 1,
+  "id": "559616",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
  "560645": {
   "away_goals": 0,
   "home_goals": 4,
@@ -60,6 +81,13 @@
   "home_goals": 4,
   "id": "560649",
   "settled_at": "2026-11-24T07:26:13Z",
+  "status": "final"
+ },
+ "560658": {
+  "away_goals": 2,
+  "home_goals": 3,
+  "id": "560658",
+  "settled_at": "2026-11-28T11:59:19Z",
   "status": "final"
  },
  "561953": {
@@ -146,6 +174,13 @@
   "settled_at": "2026-11-26T06:47:29Z",
   "status": "final"
  },
+ "561968": {
+  "away_goals": 0,
+  "home_goals": 2,
+  "id": "561968",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
  "564749": {
   "away_goals": 2,
   "home_goals": 3,
@@ -181,6 +216,13 @@
   "settled_at": "2026-11-24T07:26:13Z",
   "status": "final"
  },
+ "564765": {
+  "away_goals": 3,
+  "home_goals": 1,
+  "id": "564765",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
  "565863": {
   "away_goals": 0,
   "home_goals": 4,
@@ -193,6 +235,20 @@
   "home_goals": 3,
   "id": "565864",
   "settled_at": "2026-11-23T10:38:27Z",
+  "status": "final"
+ },
+ "565869": {
+  "away_goals": 3,
+  "home_goals": 3,
+  "id": "565869",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "567361": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "id": "567361",
+  "settled_at": "2026-11-28T11:59:19Z",
   "status": "final"
  },
  "575395": {
@@ -291,6 +347,388 @@
   "home_goals": 2,
   "id": "575411",
   "settled_at": "2026-11-26T06:47:29Z",
+  "status": "final"
+ },
+ "fdcouk-ARG-20261126-boca-juniors-ind-rivadavia": {
+  "away_goals": 0,
+  "home_goals": 2,
+  "id": "fdcouk-ARG-20261126-boca-juniors-ind-rivadavia",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-BRA-20261124-chapecoense-sc-palmeiras": {
+  "away_goals": 0,
+  "home_goals": 3,
+  "id": "fdcouk-BRA-20261124-chapecoense-sc-palmeiras",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-BRA-20261125-atletico-mg-corinthians": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "id": "fdcouk-BRA-20261125-atletico-mg-corinthians",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-BRA-20261126-sao-paulo-remo": {
+  "away_goals": 1,
+  "home_goals": 3,
+  "id": "fdcouk-BRA-20261126-sao-paulo-remo",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-E2-20261124-blackpool-leicester": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-E2-20261124-blackpool-leicester",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-E2-20261124-bradford-barnsley": {
+  "away_goals": 0,
+  "home_goals": 3,
+  "ht_away_goals": 0,
+  "ht_home_goals": 1,
+  "id": "fdcouk-E2-20261124-bradford-barnsley",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-E2-20261124-bromley-wycombe": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-E2-20261124-bromley-wycombe",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-E2-20261124-stevenage-sheffield-weds": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-E2-20261124-stevenage-sheffield-weds",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-E3-20261124-crawley-town-barnet": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-E3-20261124-crawley-town-barnet",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-E3-20261124-port-vale-northampton": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-E3-20261124-port-vale-northampton",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-altrincham-wealdstone": {
+  "away_goals": 0,
+  "home_goals": 3,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261124-altrincham-wealdstone",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-boston-utd-barrow": {
+  "away_goals": 1,
+  "home_goals": 0,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261124-boston-utd-barrow",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-carlisle-tamworth": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261124-carlisle-tamworth",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-eastleigh-yeovil": {
+  "away_goals": 3,
+  "home_goals": 1,
+  "ht_away_goals": 1,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261124-eastleigh-yeovil",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-forest-green-southend": {
+  "away_goals": 2,
+  "home_goals": 0,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261124-forest-green-southend",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-fylde-halifax": {
+  "away_goals": 2,
+  "home_goals": 0,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261124-fylde-halifax",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-hornchurch-sutton": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261124-hornchurch-sutton",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-scunthorpe-gateshead": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "ht_away_goals": 1,
+  "ht_home_goals": 1,
+  "id": "fdcouk-EC-20261124-scunthorpe-gateshead",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261124-woking-worthing": {
+  "away_goals": 3,
+  "home_goals": 4,
+  "ht_away_goals": 1,
+  "ht_home_goals": 1,
+  "id": "fdcouk-EC-20261124-woking-worthing",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261125-boreham-wood-aldershot": {
+  "away_goals": 1,
+  "home_goals": 4,
+  "ht_away_goals": 1,
+  "ht_home_goals": 2,
+  "id": "fdcouk-EC-20261125-boreham-wood-aldershot",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261125-harrogate-kidderminster": {
+  "away_goals": 1,
+  "home_goals": 3,
+  "ht_away_goals": 1,
+  "ht_home_goals": 0,
+  "id": "fdcouk-EC-20261125-harrogate-kidderminster",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-EC-20261125-hartlepool-solihull": {
+  "away_goals": 0,
+  "home_goals": 2,
+  "ht_away_goals": 0,
+  "ht_home_goals": 1,
+  "id": "fdcouk-EC-20261125-hartlepool-solihull",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261124-benevento-empoli": {
+  "away_goals": 0,
+  "home_goals": 5,
+  "ht_away_goals": 0,
+  "ht_home_goals": 2,
+  "id": "fdcouk-I2-20261124-benevento-empoli",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261124-cesena-ascoli": {
+  "away_goals": 1,
+  "home_goals": 5,
+  "ht_away_goals": 0,
+  "ht_home_goals": 1,
+  "id": "fdcouk-I2-20261124-cesena-ascoli",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261124-juve-stabia-catanzaro": {
+  "away_goals": 3,
+  "home_goals": 1,
+  "ht_away_goals": 2,
+  "ht_home_goals": 0,
+  "id": "fdcouk-I2-20261124-juve-stabia-catanzaro",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261124-palermo-sudtirol": {
+  "away_goals": 1,
+  "home_goals": 4,
+  "ht_away_goals": 0,
+  "ht_home_goals": 3,
+  "id": "fdcouk-I2-20261124-palermo-sudtirol",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261124-vicenza-carrarese": {
+  "away_goals": 1,
+  "home_goals": 0,
+  "ht_away_goals": 1,
+  "ht_home_goals": 0,
+  "id": "fdcouk-I2-20261124-vicenza-carrarese",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261124-virtus-entella-hellas-verona": {
+  "away_goals": 1,
+  "home_goals": 2,
+  "ht_away_goals": 1,
+  "ht_home_goals": 1,
+  "id": "fdcouk-I2-20261124-virtus-entella-hellas-verona",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261125-cremonese-avellino": {
+  "away_goals": 1,
+  "home_goals": 0,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-I2-20261125-cremonese-avellino",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261125-mantova-arezzo": {
+  "away_goals": 0,
+  "home_goals": 3,
+  "ht_away_goals": 0,
+  "ht_home_goals": 1,
+  "id": "fdcouk-I2-20261125-mantova-arezzo",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261125-padova-sampdoria": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "ht_away_goals": 1,
+  "ht_home_goals": 1,
+  "id": "fdcouk-I2-20261125-padova-sampdoria",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-I2-20261125-pisa-modena": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "ht_away_goals": 0,
+  "ht_home_goals": 0,
+  "id": "fdcouk-I2-20261125-pisa-modena",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-JPN-20261125-avispa-fukuoka-yokohama-f-marinos": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "id": "fdcouk-JPN-20261125-avispa-fukuoka-yokohama-f-marinos",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-JPN-20261125-chiba-nagoya-grampus": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "id": "fdcouk-JPN-20261125-chiba-nagoya-grampus",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-JPN-20261125-fc-tokyo-sanfrecce-hiroshima": {
+  "away_goals": 2,
+  "home_goals": 2,
+  "id": "fdcouk-JPN-20261125-fc-tokyo-sanfrecce-hiroshima",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-JPN-20261125-mito-verdy": {
+  "away_goals": 0,
+  "home_goals": 1,
+  "id": "fdcouk-JPN-20261125-mito-verdy",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-JPN-20261125-okayama-shimizu-s-pulse": {
+  "away_goals": 0,
+  "home_goals": 2,
+  "id": "fdcouk-JPN-20261125-okayama-shimizu-s-pulse",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-JPN-20261125-urawa-reds-cerezo-osaka": {
+  "away_goals": 2,
+  "home_goals": 2,
+  "id": "fdcouk-JPN-20261125-urawa-reds-cerezo-osaka",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-JPN-20261125-v-varen-nagasaki-kawasaki-frontale": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "id": "fdcouk-JPN-20261125-v-varen-nagasaki-kawasaki-frontale",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-MEX-20261126-monterrey-club-america": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "id": "fdcouk-MEX-20261126-monterrey-club-america",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-MEX-20261126-toluca-atlas": {
+  "away_goals": 0,
+  "home_goals": 2,
+  "id": "fdcouk-MEX-20261126-toluca-atlas",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-MEX-20261127-club-leon-cruz-azul": {
+  "away_goals": 4,
+  "home_goals": 0,
+  "id": "fdcouk-MEX-20261127-club-leon-cruz-azul",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-MEX-20261127-pachuca-guadalajara-chivas": {
+  "away_goals": 1,
+  "home_goals": 2,
+  "id": "fdcouk-MEX-20261127-pachuca-guadalajara-chivas",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-SC0-20261124-hibernian-dundee": {
+  "away_goals": 1,
+  "home_goals": 2,
+  "ht_away_goals": 0,
+  "ht_home_goals": 2,
+  "id": "fdcouk-SC0-20261124-hibernian-dundee",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-SC0-20261124-rangers-aberdeen": {
+  "away_goals": 2,
+  "home_goals": 3,
+  "ht_away_goals": 1,
+  "ht_home_goals": 0,
+  "id": "fdcouk-SC0-20261124-rangers-aberdeen",
+  "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "fdcouk-USA-20261125-san-jose-earthquakes-houston-dynamo": {
+  "away_goals": 1,
+  "home_goals": 2,
+  "id": "fdcouk-USA-20261125-san-jose-earthquakes-houston-dynamo",
+  "settled_at": "2026-11-28T11:59:19Z",
   "status": "final"
  },
  "oddsapi-1abbe02767589722b5de92e94e96429d": {
