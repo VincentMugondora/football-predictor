@@ -22,7 +22,33 @@
   ],
   "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "1-2"
+ },
+ "558507": {
+  "away": "Como",
+  "confidence": "high",
+  "date": "2026-12-05T14:00:00Z",
+  "div": "I1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Monza",
+  "id": "558507",
+  "league": "Serie A",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   7.162,
+   4.931,
+   1.521
+  ],
+  "p": [
+   0.1387,
+   0.2047,
+   0.6566
+  ],
+  "p_score": 0.095,
+  "pick": "away",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558509": {
@@ -48,7 +74,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558510": {
@@ -74,7 +100,7 @@
   ],
   "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558511": {
@@ -100,7 +126,7 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "558512": {
@@ -126,7 +152,7 @@
   ],
   "p_score": 0.08,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "3-1"
  },
  "558513": {
@@ -178,7 +204,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558515": {
@@ -230,7 +256,7 @@
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558517": {
@@ -256,7 +282,7 @@
   ],
   "p_score": 0.086,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558518": {
@@ -282,7 +308,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "558519": {
@@ -464,7 +490,7 @@
   ],
   "p_score": 0.074,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558819": {
@@ -490,7 +516,7 @@
   ],
   "p_score": 0.078,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "558820": {
@@ -542,7 +568,7 @@
   ],
   "p_score": 0.09,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558822": {
@@ -568,7 +594,7 @@
   ],
   "p_score": 0.091,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558823": {
@@ -594,7 +620,7 @@
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "558824": {
@@ -620,7 +646,7 @@
   ],
   "p_score": 0.08,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "558825": {
@@ -646,7 +672,7 @@
   ],
   "p_score": 0.086,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "558826": {
@@ -672,7 +698,7 @@
   ],
   "p_score": 0.075,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "3-1"
  },
  "558827": {
@@ -698,7 +724,7 @@
   ],
   "p_score": 0.074,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "559609": {
@@ -724,7 +750,7 @@
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "559612": {
@@ -750,7 +776,7 @@
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "559613": {
@@ -776,7 +802,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "559614": {
@@ -802,7 +828,7 @@
   ],
   "p_score": 0.139,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "559615": {
@@ -828,7 +854,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "559616": {
@@ -880,7 +906,7 @@
   ],
   "p_score": 0.1,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "559618": {
@@ -906,7 +932,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "559619": {
@@ -932,7 +958,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "559620": {
@@ -958,7 +984,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560645": {
@@ -1062,7 +1088,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560653": {
@@ -1088,7 +1114,7 @@
   ],
   "p_score": 0.091,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "560654": {
@@ -1114,7 +1140,7 @@
   ],
   "p_score": 0.1,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "560655": {
@@ -1140,7 +1166,7 @@
   ],
   "p_score": 0.085,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560656": {
@@ -1166,7 +1192,7 @@
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "560657": {
@@ -1192,7 +1218,7 @@
   ],
   "p_score": 0.084,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "560658": {
@@ -1244,7 +1270,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560660": {
@@ -1270,7 +1296,7 @@
   ],
   "p_score": 0.114,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "560661": {
@@ -1296,7 +1322,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560662": {
@@ -1322,7 +1348,7 @@
   ],
   "p_score": 0.107,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "560663": {
@@ -1348,7 +1374,7 @@
   ],
   "p_score": 0.104,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "560664": {
@@ -1374,7 +1400,7 @@
   ],
   "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "560665": {
@@ -1400,7 +1426,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560666": {
@@ -1426,7 +1452,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560667": {
@@ -1452,7 +1478,7 @@
   ],
   "p_score": 0.115,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "560668": {
@@ -1478,7 +1504,7 @@
   ],
   "p_score": 0.085,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560669": {
@@ -1504,7 +1530,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560670": {
@@ -1530,7 +1556,7 @@
   ],
   "p_score": 0.078,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "560671": {
@@ -1556,8 +1582,30 @@
   ],
   "p_score": 0.084,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
+ },
+ "560676": {
+  "away": "Liverpool",
+  "confidence": "low",
+  "date": "2026-12-05T12:30:00Z",
+  "div": "E0",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Chelsea",
+  "id": "560676",
+  "league": "Premier League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.3243,
+   0.2655,
+   0.4102
+  ],
+  "p_score": 0.084,
+  "pick": "away",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "1-2"
  },
  "561953": {
   "away": "Preston",
@@ -1894,7 +1942,7 @@
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561966": {
@@ -1920,7 +1968,7 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561967": {
@@ -1946,7 +1994,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561968": {
@@ -2024,7 +2072,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561971": {
@@ -2050,7 +2098,7 @@
   ],
   "p_score": 0.089,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561972": {
@@ -2128,7 +2176,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561975": {
@@ -2154,7 +2202,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561976": {
@@ -2180,7 +2228,29 @@
   ],
   "p_score": 0.08,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
+ },
+ "561977": {
+  "away": "Swansea",
+  "confidence": "low",
+  "date": "2026-12-05T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Bristol City",
+  "id": "561977",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.3625,
+   0.2911,
+   0.3464
+  ],
+  "p_score": 0.083,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "561979": {
@@ -2206,8 +2276,74 @@
   ],
   "p_score": 0.087,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
+ },
+ "561983": {
+  "away": "Blackburn",
+  "confidence": "medium",
+  "date": "2026-12-05T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Bolton",
+  "id": "561983",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.5282,
+   0.2525,
+   0.2193
+  ],
+  "p_score": 0.096,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
+ },
+ "561984": {
+  "away": "Millwall",
+  "confidence": "low",
+  "date": "2026-12-05T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Watford",
+  "id": "561984",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.3256,
+   0.2914,
+   0.383
+  ],
+  "p_score": 0.085,
+  "pick": "away",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "1-2"
+ },
+ "561988": {
+  "away": "Derby",
+  "confidence": "high",
+  "date": "2026-12-05T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Middlesbrough",
+  "id": "561988",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.705,
+   0.1834,
+   0.1116
+  ],
+  "p_score": 0.092,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
  },
  "564749": {
   "away": "Villarreal",
@@ -2362,7 +2498,7 @@
   ],
   "p_score": 0.083,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "564759": {
@@ -2388,7 +2524,7 @@
   ],
   "p_score": 0.1,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "564760": {
@@ -2440,7 +2576,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "564762": {
@@ -2466,7 +2602,7 @@
   ],
   "p_score": 0.127,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "564763": {
@@ -2492,7 +2628,7 @@
   ],
   "p_score": 0.129,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "564764": {
@@ -2518,7 +2654,7 @@
   ],
   "p_score": 0.091,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "564765": {
@@ -2570,7 +2706,7 @@
   ],
   "p_score": 0.1,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-2"
  },
  "564767": {
@@ -2596,7 +2732,7 @@
   ],
   "p_score": 0.099,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "564770": {
@@ -2622,7 +2758,33 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
+ },
+ "564772": {
+  "away": "La Coruna",
+  "confidence": "low",
+  "date": "2026-12-05T13:00:00Z",
+  "div": "SP1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Santander",
+  "id": "564772",
+  "league": "La Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.411,
+   4.079,
+   2.941
+  ],
+  "p": [
+   0.4092,
+   0.2563,
+   0.3345
+  ],
+  "p_score": 0.081,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "564855": {
@@ -2648,7 +2810,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "564857": {
@@ -2674,7 +2836,7 @@
   ],
   "p_score": 0.089,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "565863": {
@@ -2856,7 +3018,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "565871": {
@@ -2882,7 +3044,7 @@
   ],
   "p_score": 0.084,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "565872": {
@@ -2908,7 +3070,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "565873": {
@@ -2934,7 +3096,7 @@
   ],
   "p_score": 0.08,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "565874": {
@@ -2963,6 +3125,110 @@
   "predicted_at": "2026-11-28T11:59:19Z",
   "score": "1-3"
  },
+ "565875": {
+  "away": "Hamburg",
+  "confidence": "low",
+  "date": "2026-12-05T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Union Berlin",
+  "id": "565875",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.638,
+   3.78,
+   2.805
+  ],
+  "p": [
+   0.3709,
+   0.2808,
+   0.3483
+  ],
+  "p_score": 0.083,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
+ },
+ "565877": {
+  "away": "Gladbach",
+  "confidence": "high",
+  "date": "2026-12-05T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Bayer Leverkusen",
+  "id": "565877",
+  "league": "Bundesliga",
+  "margin": 2,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.43,
+   5.977,
+   7.501
+  ],
+  "p": [
+   0.7012,
+   0.1637,
+   0.1351
+  ],
+  "p_score": 0.077,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "3-1"
+ },
+ "565879": {
+  "away": "Mainz 05",
+  "confidence": "high",
+  "date": "2026-12-05T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "RB Leipzig",
+  "id": "565879",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.632,
+   5.163,
+   5.163
+  ],
+  "p": [
+   0.6143,
+   0.1903,
+   0.1954
+  ],
+  "p_score": 0.076,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
+ },
+ "565881": {
+  "away": "Hoffenheim",
+  "confidence": "low",
+  "date": "2026-12-05T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Freiburg",
+  "id": "565881",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.191,
+   4.108,
+   3.333
+  ],
+  "p": [
+   0.4447,
+   0.267,
+   0.2883
+  ],
+  "p_score": 0.089,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
+ },
  "565882": {
   "away": "Paderborn",
   "confidence": "high",
@@ -2986,8 +3252,34 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "3-0"
+ },
+ "565883": {
+  "away": "K\u00f6ln",
+  "confidence": "low",
+  "date": "2026-12-05T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-11-28T14:35:41Z",
+  "home": "Augsburg",
+  "id": "565883",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.297,
+   4.002,
+   3.178
+  ],
+  "p": [
+   0.4287,
+   0.2633,
+   0.308
+  ],
+  "p_score": 0.086,
+  "pick": "home",
+  "predicted_at": "2026-11-28T14:35:41Z",
+  "score": "2-1"
  },
  "567356": {
   "away": "Estrela",
@@ -3012,7 +3304,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "567357": {
@@ -3038,7 +3330,7 @@
   ],
   "p_score": 0.156,
   "pick": "draw",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-1"
  },
  "567358": {
@@ -3064,7 +3356,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "567359": {
@@ -3090,7 +3382,7 @@
   ],
   "p_score": 0.121,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "567360": {
@@ -3116,7 +3408,7 @@
   ],
   "p_score": 0.159,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "567361": {
@@ -3168,7 +3460,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "567363": {
@@ -3194,7 +3486,7 @@
   ],
   "p_score": 0.1,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "567364": {
@@ -3220,7 +3512,7 @@
   ],
   "p_score": 0.081,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "567365": {
@@ -3246,7 +3538,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "575395": {
@@ -3662,7 +3954,7 @@
   ],
   "p_score": 0.102,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-ARG-20261129-boca-juniors-gimnasia-l-p": {
@@ -3688,7 +3980,7 @@
   ],
   "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-ARG-20261129-instituto-river-plate": {
@@ -3714,7 +4006,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-ARG-20261129-rosario-central-barracas-central": {
@@ -3740,7 +4032,7 @@
   ],
   "p_score": 0.137,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-AUT-20261128-a-lustenau-sk-rapid": {
@@ -3766,7 +4058,7 @@
   ],
   "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-2"
  },
  "fdcouk-AUT-20261128-austria-vienna-wolfsberger-ac": {
@@ -3792,7 +4084,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-AUT-20261129-ried-hartberg": {
@@ -3818,7 +4110,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-AUT-20261129-salzburg-lask": {
@@ -3844,7 +4136,7 @@
   ],
   "p_score": 0.078,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-AUT-20261129-sturm-graz-tirol": {
@@ -3870,7 +4162,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-B1-20261128-cercle-brugge-mechelen": {
@@ -3896,7 +4188,7 @@
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-B1-20261128-charleroi-beveren": {
@@ -3922,7 +4214,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-B1-20261128-lommel-sk-waregem": {
@@ -3948,7 +4240,7 @@
   ],
   "p_score": 0.082,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-B1-20261128-westerlo-raal-la-louviere": {
@@ -3974,7 +4266,7 @@
   ],
   "p_score": 0.084,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-B1-20261129-antwerp-anderlecht": {
@@ -4000,7 +4292,7 @@
   ],
   "p_score": 0.091,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-B1-20261129-st-gilloise-gent": {
@@ -4026,7 +4318,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-B1-20261129-st-truiden-genk": {
@@ -4052,7 +4344,7 @@
   ],
   "p_score": 0.082,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-B1-20261129-standard-club-brugge": {
@@ -4078,7 +4370,7 @@
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-BRA-20261124-chapecoense-sc-palmeiras": {
@@ -4182,7 +4474,7 @@
   ],
   "p_score": 0.087,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "fdcouk-BRA-20261129-botafogo-rj-bahia": {
@@ -4208,7 +4500,7 @@
   ],
   "p_score": 0.091,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-BRA-20261129-corinthians-gremio": {
@@ -4234,7 +4526,7 @@
   ],
   "p_score": 0.138,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-BRA-20261129-coritiba-flamengo-rj": {
@@ -4260,7 +4552,7 @@
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-BRA-20261129-internacional-bragantino": {
@@ -4286,7 +4578,7 @@
   ],
   "p_score": 0.105,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-BRA-20261129-mirassol-athletico-pr": {
@@ -4312,7 +4604,7 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-BRA-20261129-vitoria-santos": {
@@ -4338,7 +4630,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-D2-20261128-dresden-st-pauli": {
@@ -4442,7 +4734,7 @@
   ],
   "p_score": 0.087,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-D2-20261129-braunschweig-wolfsburg": {
@@ -4468,7 +4760,7 @@
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-D2-20261129-greuther-furth-bielefeld": {
@@ -4494,7 +4786,7 @@
   ],
   "p_score": 0.091,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-D2-20261129-magdeburg-cottbus": {
@@ -4520,7 +4812,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-DNK-20261129-fc-copenhagen-midtjylland": {
@@ -4546,7 +4838,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-DNK-20261129-lyngby-viborg": {
@@ -4572,7 +4864,7 @@
   ],
   "p_score": 0.093,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-DNK-20261129-randers-fc-horsens": {
@@ -4598,7 +4890,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-DNK-20261129-silkeborg-aarhus": {
@@ -4624,7 +4916,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-DNK-20261130-odense-nordsjaelland": {
@@ -4650,7 +4942,7 @@
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-E2-20261124-blackpool-leicester": {
@@ -4806,7 +5098,7 @@
   ],
   "p_score": 0.084,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-E2-20261128-bromley-burton": {
@@ -4832,7 +5124,7 @@
   ],
   "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E2-20261128-leicester-mansfield": {
@@ -4858,7 +5150,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E2-20261128-luton-oxford": {
@@ -4884,7 +5176,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E2-20261128-milton-keynes-dons-notts-county": {
@@ -4962,7 +5254,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E2-20261128-stevenage-blackpool": {
@@ -4988,7 +5280,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-E2-20261128-stockport-leyton-orient": {
@@ -5014,7 +5306,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E2-20261128-wigan-plymouth": {
@@ -5040,7 +5332,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E2-20261128-wycombe-bradford": {
@@ -5066,7 +5358,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E3-20261124-crawley-town-barnet": {
@@ -5170,7 +5462,7 @@
   ],
   "p_score": 0.086,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-E3-20261128-crewe-grimsby": {
@@ -5196,7 +5488,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-E3-20261128-exeter-crawley-town": {
@@ -5248,7 +5540,7 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E3-20261128-port-vale-newport-county": {
@@ -5274,7 +5566,7 @@
   ],
   "p_score": 0.107,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-E3-20261128-rochdale-barnet": {
@@ -5300,7 +5592,7 @@
   ],
   "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-E3-20261128-rotherham-oldham": {
@@ -5326,7 +5618,7 @@
   ],
   "p_score": 0.082,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-E3-20261128-salford-gillingham": {
@@ -5352,7 +5644,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E3-20261128-shrewsbury-cheltenham": {
@@ -5378,7 +5670,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-E3-20261128-swindon-chesterfield": {
@@ -5404,7 +5696,7 @@
   ],
   "p_score": 0.095,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-E3-20261128-walsall-northampton": {
@@ -5430,7 +5722,7 @@
   ],
   "p_score": 0.086,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-EC-20261124-altrincham-wealdstone": {
@@ -5768,7 +6060,7 @@
   ],
   "p_score": 0.086,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-EC-20261128-boreham-wood-gateshead": {
@@ -5794,7 +6086,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "fdcouk-EC-20261128-boston-utd-kidderminster": {
@@ -5820,7 +6112,7 @@
   ],
   "p_score": 0.102,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-EC-20261128-carlisle-sutton": {
@@ -5846,7 +6138,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-EC-20261128-eastleigh-halifax": {
@@ -5872,7 +6164,7 @@
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-EC-20261128-forest-green-tamworth": {
@@ -5898,7 +6190,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-EC-20261128-fylde-aldershot": {
@@ -5950,7 +6242,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-EC-20261128-hartlepool-southend": {
@@ -5976,7 +6268,7 @@
   ],
   "p_score": 0.093,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-EC-20261128-hornchurch-solihull": {
@@ -6002,7 +6294,7 @@
   ],
   "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-EC-20261128-woking-barrow": {
@@ -6054,7 +6346,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-G1-20261128-kifisia-kalamata": {
@@ -6080,7 +6372,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-G1-20261128-volos-nfc-asteras-tripolis": {
@@ -6106,7 +6398,7 @@
   ],
   "p_score": 0.082,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-G1-20261129-aek-paok": {
@@ -6132,7 +6424,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-G1-20261129-aris-olympiakos": {
@@ -6158,7 +6450,7 @@
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "fdcouk-G1-20261129-atromitos-panathinaikos": {
@@ -6184,7 +6476,7 @@
   ],
   "p_score": 0.121,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "fdcouk-G1-20261129-ofi-crete-levadeiakos": {
@@ -6210,7 +6502,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-I2-20261124-benevento-empoli": {
@@ -6574,7 +6866,7 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-I2-20261128-vicenza-cesena": {
@@ -6600,7 +6892,7 @@
   ],
   "p_score": 0.083,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-I2-20261129-arezzo-pisa": {
@@ -6626,7 +6918,7 @@
   ],
   "p_score": 0.095,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-I2-20261129-modena-padova": {
@@ -6652,7 +6944,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-I2-20261129-sampdoria-cremonese": {
@@ -6678,7 +6970,7 @@
   ],
   "p_score": 0.081,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-I2-20261129-sudtirol-mantova": {
@@ -6704,7 +6996,7 @@
   ],
   "p_score": 0.086,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-I2-20261130-catanzaro-avellino": {
@@ -6730,7 +7022,7 @@
   ],
   "p_score": 0.082,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-JPN-20261125-avispa-fukuoka-yokohama-f-marinos": {
@@ -6938,7 +7230,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-JPN-20261129-machida-verdy": {
@@ -6964,7 +7256,7 @@
   ],
   "p_score": 0.163,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-JPN-20261129-mito-v-varen-nagasaki": {
@@ -6990,7 +7282,7 @@
   ],
   "p_score": 0.093,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "fdcouk-JPN-20261129-nagoya-grampus-avispa-fukuoka": {
@@ -7016,7 +7308,7 @@
   ],
   "p_score": 0.146,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-JPN-20261129-yokohama-f-marinos-fc-tokyo": {
@@ -7042,7 +7334,7 @@
   ],
   "p_score": 0.099,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-MEX-20261126-monterrey-club-america": {
@@ -7172,7 +7464,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-MEX-20261129-club-america-monterrey": {
@@ -7198,7 +7490,7 @@
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-MEX-20261130-cruz-azul-club-leon": {
@@ -7224,7 +7516,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-MEX-20261130-guadalajara-chivas-pachuca": {
@@ -7250,7 +7542,7 @@
   ],
   "p_score": 0.115,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-NOR-20261128-bodo-glimt-kfum-oslo": {
@@ -7276,7 +7568,7 @@
   ],
   "p_score": 0.101,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "fdcouk-NOR-20261128-rosenborg-molde": {
@@ -7302,7 +7594,7 @@
   ],
   "p_score": 0.059,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "3-2"
  },
  "fdcouk-NOR-20261129-brann-kristiansund": {
@@ -7328,7 +7620,7 @@
   ],
   "p_score": 0.086,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-NOR-20261129-fredrikstad-aalesund": {
@@ -7354,7 +7646,7 @@
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-NOR-20261129-sandefjord-tromso": {
@@ -7380,7 +7672,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-NOR-20261129-start-sarpsborg-08": {
@@ -7406,7 +7698,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-NOR-20261129-viking-valerenga": {
@@ -7432,7 +7724,7 @@
   ],
   "p_score": 0.072,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "3-1"
  },
  "fdcouk-NOR-20261130-lillestrom-hamkam": {
@@ -7458,7 +7750,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261128-slask-wroclaw-gks-katowice": {
@@ -7484,7 +7776,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-POL-20261128-widzew-lodz-zaglebie": {
@@ -7536,7 +7828,7 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261129-jagiellonia-radomiak-radom": {
@@ -7562,7 +7854,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261129-lech-poznan-pogon-szczecin": {
@@ -7588,7 +7880,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261129-legia-wieczysta-krakow": {
@@ -7614,7 +7906,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261130-korona-kielce-cracovia": {
@@ -7640,7 +7932,7 @@
   ],
   "p_score": 0.109,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-ROU-20261128-corvinul-farul-constanta": {
@@ -7666,7 +7958,7 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-ROU-20261128-fc-voluntari-cfr-cluj": {
@@ -7718,7 +8010,7 @@
   ],
   "p_score": 0.12,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-ROU-20261129-fc-rapid-bucuresti-fc-botosani": {
@@ -7744,7 +8036,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-ROU-20261129-otelul-uta-arad": {
@@ -7770,7 +8062,7 @@
   ],
   "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-ROU-20261130-univ-craiova-dinamo-bucuresti": {
@@ -7796,7 +8088,7 @@
   ],
   "p_score": 0.083,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-SC0-20261124-hibernian-dundee": {
@@ -7874,7 +8166,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SC0-20261128-dundee-united-st-johnstone": {
@@ -7900,7 +8192,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SC0-20261128-motherwell-hibernian": {
@@ -7926,7 +8218,7 @@
   ],
   "p_score": 0.082,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-SC0-20261128-rangers-falkirk": {
@@ -7952,7 +8244,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "fdcouk-SC0-20261128-st-mirren-kilmarnock": {
@@ -7978,7 +8270,7 @@
   ],
   "p_score": 0.089,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SC0-20261129-hearts-celtic": {
@@ -8004,7 +8296,7 @@
   ],
   "p_score": 0.086,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-SP2-20261128-albacete-tenerife": {
@@ -8030,7 +8322,7 @@
   ],
   "p_score": 0.104,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SP2-20261128-eibar-burgos": {
@@ -8056,7 +8348,7 @@
   ],
   "p_score": 0.105,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SP2-20261128-eldense-girona": {
@@ -8082,7 +8374,7 @@
   ],
   "p_score": 0.088,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-SP2-20261128-las-palmas-andorra": {
@@ -8134,7 +8426,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SP2-20261129-almer-a-sp-gijon": {
@@ -8160,7 +8452,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SP2-20261129-c-diz-cordoba": {
@@ -8186,7 +8478,7 @@
   ],
   "p_score": 0.087,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-SP2-20261129-granada-ceuta": {
@@ -8212,7 +8504,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SP2-20261129-mallorca-castellon": {
@@ -8238,7 +8530,7 @@
   ],
   "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SP2-20261130-oviedo-celta-b": {
@@ -8264,7 +8556,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SWE-20261129-degerfors-orgryte": {
@@ -8290,7 +8582,7 @@
   ],
   "p_score": 0.112,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SWE-20261129-djurgarden-hacken": {
@@ -8316,7 +8608,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SWE-20261129-elfsborg-gais": {
@@ -8342,7 +8634,7 @@
   ],
   "p_score": 0.119,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SWE-20261129-goteborg-sirius": {
@@ -8368,7 +8660,7 @@
   ],
   "p_score": 0.104,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "fdcouk-SWE-20261129-halmstad-mjallby": {
@@ -8394,7 +8686,7 @@
   ],
   "p_score": 0.193,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SWE-20261129-kalmar-aik": {
@@ -8420,7 +8712,7 @@
   ],
   "p_score": 0.102,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SWE-20261129-malmo-ff-brommapojkarna": {
@@ -8446,7 +8738,7 @@
   ],
   "p_score": 0.118,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-SWE-20261129-vasteras-sk-hammarby": {
@@ -8472,7 +8764,7 @@
   ],
   "p_score": 0.159,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "0-1"
  },
  "fdcouk-SWZ-20261128-grasshoppers-basel": {
@@ -8498,7 +8790,7 @@
   ],
   "p_score": 0.088,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-SWZ-20261128-servette-lausanne": {
@@ -8524,7 +8816,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SWZ-20261128-vaduz-zurich": {
@@ -8550,7 +8842,7 @@
   ],
   "p_score": 0.08,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SWZ-20261129-luzern-lugano": {
@@ -8576,7 +8868,7 @@
   ],
   "p_score": 0.083,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-SWZ-20261129-sion-young-boys": {
@@ -8602,7 +8894,7 @@
   ],
   "p_score": 0.075,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-SWZ-20261129-thun-st-gallen": {
@@ -8628,7 +8920,7 @@
   ],
   "p_score": 0.072,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-T1-20261128-gaziantep-amedspor": {
@@ -8654,7 +8946,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-T1-20261128-samsunspor-genclerbirligi": {
@@ -8706,7 +8998,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-T1-20261129-eyupspor-buyuksehyr": {
@@ -8732,7 +9024,7 @@
   ],
   "p_score": 0.097,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-T1-20261129-fenerbahce-erzurumspor": {
@@ -8758,7 +9050,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-0"
  },
  "fdcouk-T1-20261130-besiktas-galatasaray": {
@@ -8784,7 +9076,7 @@
   ],
   "p_score": 0.082,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-T1-20261130-goztep-trabzonspor": {
@@ -8810,7 +9102,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-USA-20261125-san-jose-earthquakes-houston-dynamo": {
@@ -8862,7 +9154,7 @@
   ],
   "p_score": 0.074,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-USA-20261128-fc-cincinnati-nashville-sc": {
@@ -8888,7 +9180,7 @@
   ],
   "p_score": 0.091,
   "pick": "away",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-2"
  },
  "fdcouk-USA-20261128-houston-dynamo-san-jose-earthquakes": {
@@ -8914,7 +9206,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "1-0"
  },
  "fdcouk-USA-20261128-philadelphia-union-new-england-revolution": {
@@ -8940,7 +9232,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-USA-20261129-los-angeles-fc-st-louis-city": {
@@ -8966,7 +9258,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "fdcouk-USA-20261129-portland-timbers-fc-dallas": {
@@ -8992,7 +9284,7 @@
   ],
   "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-11-28T11:59:19Z",
+  "predicted_at": "2026-11-28T14:35:41Z",
   "score": "2-1"
  },
  "oddsapi-1abbe02767589722b5de92e94e96429d": {
