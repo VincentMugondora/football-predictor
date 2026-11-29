@@ -3,14 +3,24 @@
     "name": "football-predictor",
     "slug": "football-predictor",
     "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f7d6d7b3-168d-4711-a53d-98be570d09ab",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    },
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "footballpredictor",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "com.vincentmugondora.footballpredictor",
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.vincentmugondora.footballpredictor",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -41,6 +51,16 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "f7d6d7b3-168d-4711-a53d-98be570d09ab"
+      }
     }
   }
 }
