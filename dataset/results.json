@@ -1,9 +1,30 @@
 {
+ "558513": {
+  "away_goals": 0,
+  "home_goals": 3,
+  "id": "558513",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "558514": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "id": "558514",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
  "558515": {
   "away_goals": 0,
   "home_goals": 0,
   "id": "558515",
   "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "558518": {
+  "away_goals": 0,
+  "home_goals": 4,
+  "id": "558518",
+  "settled_at": "2026-11-29T08:37:49Z",
   "status": "final"
  },
  "558519": {
@@ -48,6 +69,13 @@
   "settled_at": "2026-11-23T10:38:27Z",
   "status": "final"
  },
+ "558819": {
+  "away_goals": 2,
+  "home_goals": 2,
+  "id": "558819",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
  "558820": {
   "away_goals": 1,
   "home_goals": 1,
@@ -55,11 +83,60 @@
   "settled_at": "2026-11-28T11:59:19Z",
   "status": "final"
  },
+ "558825": {
+  "away_goals": 0,
+  "home_goals": 1,
+  "id": "558825",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "558826": {
+  "away_goals": 0,
+  "home_goals": 4,
+  "id": "558826",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "559612": {
+  "away_goals": 5,
+  "home_goals": 2,
+  "id": "559612",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "559613": {
+  "away_goals": 3,
+  "home_goals": 1,
+  "id": "559613",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "559614": {
+  "away_goals": 0,
+  "home_goals": 2,
+  "id": "559614",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
  "559616": {
   "away_goals": 0,
   "home_goals": 1,
   "id": "559616",
   "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "559617": {
+  "away_goals": 1,
+  "home_goals": 2,
+  "id": "559617",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "559620": {
+  "away_goals": 1,
+  "home_goals": 4,
+  "id": "559620",
+  "settled_at": "2026-11-29T08:37:49Z",
   "status": "final"
  },
  "560645": {
@@ -81,6 +158,27 @@
   "home_goals": 4,
   "id": "560649",
   "settled_at": "2026-11-24T07:26:13Z",
+  "status": "final"
+ },
+ "560652": {
+  "away_goals": 0,
+  "home_goals": 3,
+  "id": "560652",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "560653": {
+  "away_goals": 2,
+  "home_goals": 2,
+  "id": "560653",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "560655": {
+  "away_goals": 4,
+  "home_goals": 0,
+  "id": "560655",
+  "settled_at": "2026-11-29T08:37:49Z",
   "status": "final"
  },
  "560658": {
@@ -174,11 +272,81 @@
   "settled_at": "2026-11-26T06:47:29Z",
   "status": "final"
  },
+ "561965": {
+  "away_goals": 0,
+  "home_goals": 1,
+  "id": "561965",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561966": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "id": "561966",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561967": {
+  "away_goals": 1,
+  "home_goals": 0,
+  "id": "561967",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
  "561968": {
   "away_goals": 0,
   "home_goals": 2,
   "id": "561968",
   "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "561969": {
+  "away_goals": 0,
+  "home_goals": 1,
+  "id": "561969",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561970": {
+  "away_goals": 4,
+  "home_goals": 2,
+  "id": "561970",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561971": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "id": "561971",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561972": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "id": "561972",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561973": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "id": "561973",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561974": {
+  "away_goals": 0,
+  "home_goals": 1,
+  "id": "561974",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "561975": {
+  "away_goals": 0,
+  "home_goals": 1,
+  "id": "561975",
+  "settled_at": "2026-11-29T08:37:49Z",
   "status": "final"
  },
  "564749": {
@@ -216,11 +384,39 @@
   "settled_at": "2026-11-24T07:26:13Z",
   "status": "final"
  },
+ "564759": {
+  "away_goals": 3,
+  "home_goals": 2,
+  "id": "564759",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "564760": {
+  "away_goals": 1,
+  "home_goals": 0,
+  "id": "564760",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "564762": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "id": "564762",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
  "564765": {
   "away_goals": 3,
   "home_goals": 1,
   "id": "564765",
   "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "564767": {
+  "away_goals": 4,
+  "home_goals": 3,
+  "id": "564767",
+  "settled_at": "2026-11-29T08:37:49Z",
   "status": "final"
  },
  "565863": {
@@ -237,6 +433,27 @@
   "settled_at": "2026-11-23T10:38:27Z",
   "status": "final"
  },
+ "565866": {
+  "away_goals": 0,
+  "home_goals": 5,
+  "id": "565866",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "565867": {
+  "away_goals": 1,
+  "home_goals": 2,
+  "id": "565867",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "565868": {
+  "away_goals": 1,
+  "home_goals": 8,
+  "id": "565868",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
  "565869": {
   "away_goals": 3,
   "home_goals": 3,
@@ -244,11 +461,53 @@
   "settled_at": "2026-11-28T11:59:19Z",
   "status": "final"
  },
+ "565870": {
+  "away_goals": 2,
+  "home_goals": 2,
+  "id": "565870",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "565874": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "id": "565874",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "567356": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "id": "567356",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "567357": {
+  "away_goals": 2,
+  "home_goals": 0,
+  "id": "567357",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
  "567361": {
   "away_goals": 2,
   "home_goals": 1,
   "id": "567361",
   "settled_at": "2026-11-28T11:59:19Z",
+  "status": "final"
+ },
+ "567362": {
+  "away_goals": 0,
+  "home_goals": 0,
+  "id": "567362",
+  "settled_at": "2026-11-29T08:37:49Z",
+  "status": "final"
+ },
+ "567364": {
+  "away_goals": 2,
+  "home_goals": 1,
+  "id": "567364",
+  "settled_at": "2026-11-29T08:37:49Z",
   "status": "final"
  },
  "575395": {
