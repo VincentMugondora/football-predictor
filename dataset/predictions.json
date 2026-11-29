@@ -16,13 +16,39 @@
    3.637
   ],
   "p": [
-   0.4247,
-   0.2953,
-   0.28
+   0.4241,
+   0.2964,
+   0.2795
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "2-1"
+ },
+ "558500": {
+  "away": "Udinese",
+  "confidence": "high",
+  "date": "2026-12-06T17:00:00Z",
+  "div": "I1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Juventus",
+  "id": "558500",
+  "league": "Serie A",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.407,
+   5.223,
+   10.24
+  ],
+  "p": [
+   0.7133,
+   0.1866,
+   0.1001
+  ],
+  "p_score": 0.094,
+  "pick": "home",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "558501": {
@@ -42,13 +68,13 @@
    1.529
   ],
   "p": [
-   0.1742,
-   0.1711,
-   0.6547
+   0.1738,
+   0.1719,
+   0.6543
   ],
   "p_score": 0.068,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558502": {
@@ -68,13 +94,13 @@
    1.824
   ],
   "p": [
-   0.2085,
-   0.2483,
-   0.5432
+   0.208,
+   0.2494,
+   0.5426
   ],
-  "p_score": 0.096,
+  "p_score": 0.097,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558504": {
@@ -94,13 +120,13 @@
    3.779
   ],
   "p": [
-   0.4943,
-   0.2458,
-   0.2599
+   0.4938,
+   0.2468,
+   0.2594
   ],
   "p_score": 0.089,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "558507": {
@@ -120,13 +146,13 @@
    1.517
   ],
   "p": [
-   0.1368,
-   0.2037,
-   0.6595
+   0.1363,
+   0.2046,
+   0.6591
   ],
-  "p_score": 0.095,
+  "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558508": {
@@ -146,13 +172,13 @@
    8.903
   ],
   "p": [
-   0.7041,
-   0.1919,
-   0.104
+   0.6997,
+   0.2007,
+   0.0996
   ],
-  "p_score": 0.095,
+  "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "558509": {
@@ -198,13 +224,13 @@
    1.785
   ],
   "p": [
-   0.1953,
-   0.2365,
-   0.5682
+   0.1948,
+   0.2376,
+   0.5676
   ],
   "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558511": {
@@ -224,13 +250,13 @@
    4.295
   ],
   "p": [
-   0.4929,
-   0.2764,
-   0.2307
+   0.4923,
+   0.2775,
+   0.2302
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "558512": {
@@ -354,13 +380,13 @@
    1.898
   ],
   "p": [
-   0.2252,
-   0.2458,
-   0.529
+   0.2246,
+   0.2469,
+   0.5285
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558517": {
@@ -571,6 +597,32 @@
   "predicted_at": "2026-11-22T12:21:16Z",
   "score": "1-2"
  },
+ "558810": {
+  "away": "Excelsior",
+  "confidence": "low",
+  "date": "2026-12-06T15:45:00Z",
+  "div": "N1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Den Haag",
+  "id": "558810",
+  "league": "Eredivisie",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.34,
+   3.806,
+   3.226
+  ],
+  "p": [
+   0.4236,
+   0.2701,
+   0.3063
+  ],
+  "p_score": 0.087,
+  "pick": "home",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "2-1"
+ },
  "558811": {
   "away": "Utrecht",
   "confidence": "high",
@@ -588,13 +640,13 @@
    8.663
   ],
   "p": [
-   0.7231,
-   0.1574,
-   0.1195
+   0.7239,
+   0.1557,
+   0.1204
   ],
-  "p_score": 0.079,
+  "p_score": 0.078,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "3-1"
  },
  "558812": {
@@ -614,13 +666,13 @@
    2.441
   ],
   "p": [
-   0.347,
-   0.2477,
-   0.4053
+   0.3471,
+   0.2475,
+   0.4054
   ],
   "p_score": 0.076,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558813": {
@@ -640,13 +692,13 @@
    3.413
   ],
   "p": [
-   0.4464,
-   0.2626,
-   0.291
+   0.4432,
+   0.269,
+   0.2878
   ],
-  "p_score": 0.088,
+  "p_score": 0.089,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "558814": {
@@ -666,13 +718,13 @@
    2.254
   ],
   "p": [
-   0.3178,
-   0.2384,
-   0.4438
+   0.3161,
+   0.2417,
+   0.4422
   ],
-  "p_score": 0.077,
+  "p_score": 0.078,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558815": {
@@ -692,13 +744,13 @@
    4.896
   ],
   "p": [
-   0.5846,
-   0.2082,
-   0.2072
+   0.5841,
+   0.2093,
+   0.2066
   ],
   "p_score": 0.084,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "558816": {
@@ -718,13 +770,13 @@
    1.27
   ],
   "p": [
-   0.0774,
-   0.136,
-   0.7866
+   0.0762,
+   0.1385,
+   0.7853
   ],
   "p_score": 0.082,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-3"
  },
  "558817": {
@@ -744,13 +796,13 @@
    2.63
   ],
   "p": [
-   0.3714,
-   0.2445,
+   0.3716,
+   0.2443,
    0.3841
   ],
   "p_score": 0.072,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558818": {
@@ -770,13 +822,13 @@
    1.733
   ],
   "p": [
-   0.2072,
-   0.2126,
-   0.5802
+   0.2073,
+   0.2124,
+   0.5803
   ],
   "p_score": 0.086,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558819": {
@@ -874,13 +926,13 @@
    1.922
   ],
   "p": [
-   0.2437,
-   0.2408,
+   0.2438,
+   0.2407,
    0.5155
   ],
   "p_score": 0.09,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "558823": {
@@ -1036,7 +1088,7 @@
   ],
   "p_score": 0.097,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "559604": {
@@ -1062,7 +1114,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-0"
  },
  "559605": {
@@ -1088,7 +1140,7 @@
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "559606": {
@@ -1114,8 +1166,34 @@
   ],
   "p_score": 0.108,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
+ },
+ "559608": {
+  "away": "Brest",
+  "confidence": "medium",
+  "date": "2026-12-06T16:15:00Z",
+  "div": "F1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Rennes",
+  "id": "559608",
+  "league": "Ligue 1",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.025,
+   3.899,
+   4.004
+  ],
+  "p": [
+   0.4993,
+   0.2454,
+   0.2553
+  ],
+  "p_score": 0.089,
+  "pick": "home",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "2-1"
  },
  "559609": {
   "away": "Paris SG",
@@ -1140,7 +1218,7 @@
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "559610": {
@@ -1166,7 +1244,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "559611": {
@@ -1192,7 +1270,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "559612": {
@@ -1296,7 +1374,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "559616": {
@@ -1784,13 +1862,13 @@
    4.346
   ],
   "p": [
-   0.4973,
-   0.2957,
-   0.207
+   0.4975,
+   0.2952,
+   0.2073
   ],
-  "p_score": 0.107,
+  "p_score": 0.106,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "560663": {
@@ -1810,13 +1888,13 @@
    8.505
   ],
   "p": [
-   0.6848,
-   0.2127,
-   0.1025
+   0.6837,
+   0.2149,
+   0.1014
   ],
-  "p_score": 0.106,
+  "p_score": 0.11,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "560664": {
@@ -1836,13 +1914,13 @@
    1.958
   ],
   "p": [
-   0.2152,
-   0.278,
-   0.5068
+   0.2174,
+   0.2735,
+   0.5091
   ],
   "p_score": 0.097,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "560665": {
@@ -1862,13 +1940,13 @@
    4.922
   ],
   "p": [
-   0.5779,
-   0.2262,
-   0.1959
+   0.5802,
+   0.2215,
+   0.1983
   ],
-  "p_score": 0.093,
+  "p_score": 0.091,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560666": {
@@ -1888,13 +1966,13 @@
    3.951
   ],
   "p": [
-   0.4793,
-   0.2719,
-   0.2488
+   0.4777,
+   0.275,
+   0.2473
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560667": {
@@ -1915,12 +1993,12 @@
   ],
   "p": [
    0.211,
-   0.3047,
-   0.4843
+   0.3046,
+   0.4844
   ],
   "p_score": 0.112,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "0-1"
  },
  "560668": {
@@ -1940,13 +2018,13 @@
    3.236
   ],
   "p": [
-   0.4247,
-   0.2631,
-   0.3122
+   0.4246,
+   0.2633,
+   0.3121
   ],
   "p_score": 0.085,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560669": {
@@ -1966,13 +2044,13 @@
    5.141
   ],
   "p": [
-   0.5635,
-   0.2548,
-   0.1817
+   0.5633,
+   0.2552,
+   0.1815
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560670": {
@@ -1992,13 +2070,13 @@
    2.923
   ],
   "p": [
-   0.4057,
-   0.257,
-   0.3373
+   0.4028,
+   0.2629,
+   0.3343
   ],
-  "p_score": 0.08,
+  "p_score": 0.082,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560671": {
@@ -2018,14 +2096,36 @@
    3.022
   ],
   "p": [
-   0.3864,
-   0.2902,
-   0.3234
+   0.3835,
+   0.2961,
+   0.3204
   ],
   "p_score": 0.086,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
+ },
+ "560672": {
+  "away": "Arsenal",
+  "confidence": "low",
+  "date": "2026-12-06T16:30:00Z",
+  "div": "E0",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Tottenham",
+  "id": "560672",
+  "league": "Premier League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.2468,
+   0.3266,
+   0.4266
+  ],
+  "p_score": 0.111,
+  "pick": "away",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "0-1"
  },
  "560673": {
   "away": "Coventry",
@@ -2040,13 +2140,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.5499,
-   0.2263,
-   0.2238
+   0.5421,
+   0.2285,
+   0.2294
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560674": {
@@ -2062,13 +2162,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.5925,
-   0.2348,
-   0.1727
+   0.5855,
+   0.2374,
+   0.1771
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560675": {
@@ -2084,13 +2184,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.4732,
-   0.285,
-   0.2418
+   0.5102,
+   0.2805,
+   0.2093
   ],
-  "p_score": 0.095,
+  "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560676": {
@@ -2106,13 +2206,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.3223,
-   0.2644,
-   0.4133
+   0.3184,
+   0.267,
+   0.4146
   ],
-  "p_score": 0.084,
+  "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "560677": {
@@ -2128,13 +2228,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.3377,
-   0.2909,
-   0.3714
+   0.3315,
+   0.2905,
+   0.378
   ],
-  "p_score": 0.084,
+  "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "560678": {
@@ -2150,13 +2250,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.6579,
-   0.2113,
-   0.1308
+   0.6525,
+   0.2103,
+   0.1372
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560679": {
@@ -2172,13 +2272,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.5758,
-   0.233,
-   0.1912
+   0.591,
+   0.2245,
+   0.1845
   ],
-  "p_score": 0.096,
+  "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "560680": {
@@ -2194,13 +2294,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.2704,
-   0.288,
-   0.4416
+   0.286,
+   0.2992,
+   0.4148
   ],
-  "p_score": 0.092,
+  "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "560681": {
@@ -2216,13 +2316,13 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": null,
   "p": [
-   0.4062,
-   0.3129,
-   0.2809
+   0.4109,
+   0.3141,
+   0.275
   ],
-  "p_score": 0.089,
+  "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "561953": {
@@ -2866,13 +2966,13 @@
    2.844
   ],
   "p": [
-   0.3578,
-   0.302,
-   0.3402
+   0.3567,
+   0.3042,
+   0.3391
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "561978": {
@@ -2892,13 +2992,13 @@
    3.805
   ],
   "p": [
-   0.4894,
-   0.2475,
-   0.2631
+   0.4878,
+   0.2508,
+   0.2614
   ],
-  "p_score": 0.089,
+  "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "561979": {
@@ -2919,12 +3019,12 @@
   ],
   "p": [
    0.295,
-   0.2762,
-   0.4288
+   0.2763,
+   0.4287
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "561980": {
@@ -2944,13 +3044,13 @@
    4.136
   ],
   "p": [
-   0.4872,
-   0.2823,
-   0.2305
+   0.4873,
+   0.2821,
+   0.2306
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "561981": {
@@ -2971,12 +3071,12 @@
   ],
   "p": [
    0.2163,
-   0.2835,
-   0.5002
+   0.2836,
+   0.5001
   ],
   "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "561982": {
@@ -3002,7 +3102,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "561983": {
@@ -3022,13 +3122,13 @@
    2.838
   ],
   "p": [
-   0.3717,
-   0.2807,
-   0.3476
+   0.3718,
+   0.2805,
+   0.3477
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "561984": {
@@ -3049,12 +3149,12 @@
   ],
   "p": [
    0.2937,
-   0.3073,
-   0.399
+   0.3074,
+   0.3989
   ],
   "p_score": 0.088,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "561985": {
@@ -3075,12 +3175,12 @@
   ],
   "p": [
    0.2651,
-   0.3281,
-   0.4068
+   0.3282,
+   0.4067
   ],
   "p_score": 0.105,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "0-1"
  },
  "561986": {
@@ -3106,7 +3206,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "561987": {
@@ -3126,13 +3226,13 @@
    4.659
   ],
   "p": [
-   0.5311,
-   0.2631,
+   0.5312,
+   0.263,
    0.2058
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "561988": {
@@ -3152,13 +3252,13 @@
    9.591
   ],
   "p": [
-   0.7291,
-   0.1778,
-   0.0931
+   0.7292,
+   0.1776,
+   0.0932
   ],
   "p_score": 0.105,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-0"
  },
  "564749": {
@@ -3444,7 +3544,7 @@
   ],
   "p_score": 0.128,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "564764": {
@@ -3470,7 +3570,7 @@
   ],
   "p_score": 0.091,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "564765": {
@@ -3574,7 +3674,7 @@
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "564770": {
@@ -3600,7 +3700,7 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "564772": {
@@ -3626,7 +3726,7 @@
   ],
   "p_score": 0.08,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "564773": {
@@ -3652,8 +3752,60 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-0"
+ },
+ "564774": {
+  "away": "Valencia",
+  "confidence": "low",
+  "date": "2026-12-06T17:30:00Z",
+  "div": "SP1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Getafe",
+  "id": "564774",
+  "league": "La Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.553,
+   3.07,
+   3.54
+  ],
+  "p": [
+   0.378,
+   0.3532,
+   0.2688
+  ],
+  "p_score": 0.12,
+  "pick": "home",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "1-0"
+ },
+ "564775": {
+  "away": "Real Madrid",
+  "confidence": "medium",
+  "date": "2026-12-06T15:15:00Z",
+  "div": "SP1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Athletic Club",
+  "id": "564775",
+  "league": "La Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   5.013,
+   4.492,
+   1.73
+  ],
+  "p": [
+   0.1904,
+   0.2408,
+   0.5688
+  ],
+  "p_score": 0.097,
+  "pick": "away",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "1-2"
  },
  "564776": {
   "away": "Real Sociedad",
@@ -3678,7 +3830,7 @@
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "564777": {
@@ -3704,7 +3856,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "564855": {
@@ -3730,7 +3882,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "564857": {
@@ -3756,7 +3908,7 @@
   ],
   "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "565863": {
@@ -3984,13 +4136,13 @@
    3.387
   ],
   "p": [
-   0.4518,
-   0.2648,
-   0.2834
+   0.4519,
+   0.2646,
+   0.2835
   ],
   "p_score": 0.089,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "565873": {
@@ -4062,13 +4214,13 @@
    2.832
   ],
   "p": [
-   0.3663,
-   0.2929,
-   0.3408
+   0.3664,
+   0.2927,
+   0.3409
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "565876": {
@@ -4088,13 +4240,13 @@
    1.739
   ],
   "p": [
-   0.1817,
-   0.2623,
+   0.1818,
+   0.2622,
    0.556
   ],
   "p_score": 0.099,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "565877": {
@@ -4115,12 +4267,12 @@
   ],
   "p": [
    0.7217,
-   0.1558,
-   0.1225
+   0.1557,
+   0.1226
   ],
   "p_score": 0.077,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "3-1"
  },
  "565878": {
@@ -4140,13 +4292,13 @@
    3.246
   ],
   "p": [
-   0.4501,
-   0.2442,
+   0.4502,
+   0.2441,
    0.3057
   ],
   "p_score": 0.081,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "565879": {
@@ -4166,14 +4318,40 @@
    5.067
   ],
   "p": [
-   0.6081,
-   0.1918,
-   0.2001
+   0.6084,
+   0.1911,
+   0.2005
   ],
   "p_score": 0.075,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
+ },
+ "565880": {
+  "away": "Stuttgart",
+  "confidence": "medium",
+  "date": "2026-12-06T16:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Elversberg",
+  "id": "565880",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   3.844,
+   4.575,
+   1.918
+  ],
+  "p": [
+   0.2489,
+   0.2411,
+   0.51
+  ],
+  "p_score": 0.089,
+  "pick": "away",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "1-2"
  },
  "565881": {
   "away": "Hoffenheim",
@@ -4192,13 +4370,13 @@
    3.469
   ],
   "p": [
-   0.4605,
-   0.2634,
-   0.2761
+   0.4609,
+   0.2624,
+   0.2767
   ],
   "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "565882": {
@@ -4219,12 +4397,12 @@
   ],
   "p": [
    0.7981,
-   0.1266,
-   0.0753
+   0.1265,
+   0.0754
   ],
   "p_score": 0.08,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "3-1"
  },
  "565883": {
@@ -4244,13 +4422,13 @@
    3.18
   ],
   "p": [
-   0.4299,
-   0.2592,
-   0.3109
+   0.43,
+   0.259,
+   0.311
   ],
-  "p_score": 0.085,
+  "p_score": 0.084,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "567356": {
@@ -4328,7 +4506,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "567359": {
@@ -4354,7 +4532,7 @@
   ],
   "p_score": 0.122,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "0-1"
  },
  "567360": {
@@ -4380,7 +4558,7 @@
   ],
   "p_score": 0.16,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-0"
  },
  "567361": {
@@ -4510,8 +4688,34 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-0"
+ },
+ "567366": {
+  "away": "Gil Vicente",
+  "confidence": "low",
+  "date": "2026-12-06T15:30:00Z",
+  "div": "P1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Estrela",
+  "id": "567366",
+  "league": "Primeira Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.521,
+   3.384,
+   3.248
+  ],
+  "p": [
+   0.3817,
+   0.3255,
+   0.2928
+  ],
+  "p_score": 0.094,
+  "pick": "home",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "1-0"
  },
  "567368": {
   "away": "Porto",
@@ -4536,7 +4740,7 @@
   ],
   "p_score": 0.155,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "0-1"
  },
  "567369": {
@@ -4562,8 +4766,56 @@
   ],
   "p_score": 0.142,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "0-2"
+ },
+ "567370": {
+  "away": "Guimaraes",
+  "confidence": "low",
+  "date": "2026-12-06T18:00:00Z",
+  "div": "P1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Estoril",
+  "id": "567370",
+  "league": "Primeira Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.2872,
+   0.301,
+   0.4118
+  ],
+  "p_score": 0.089,
+  "pick": "away",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "1-2"
+ },
+ "567371": {
+  "away": "Casa Pia",
+  "confidence": "low",
+  "date": "2026-12-06T15:30:00Z",
+  "div": "P1",
+  "first_predicted_at": "2026-11-29T18:05:30Z",
+  "home": "Rio Ave",
+  "id": "567371",
+  "league": "Primeira Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.364,
+   3.466,
+   3.466
+  ],
+  "p": [
+   0.4104,
+   0.3136,
+   0.276
+  ],
+  "p_score": 0.091,
+  "pick": "home",
+  "predicted_at": "2026-11-29T18:05:30Z",
+  "score": "1-0"
  },
  "567372": {
   "away": "Arouca",
@@ -4588,7 +4840,7 @@
   ],
   "p_score": 0.116,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "575395": {
@@ -5030,7 +5282,7 @@
   ],
   "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "fdcouk-ARG-20261129-instituto-river-plate": {
@@ -5082,7 +5334,7 @@
   ],
   "p_score": 0.137,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "fdcouk-AUT-20261128-a-lustenau-sk-rapid": {
@@ -5368,7 +5620,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-B1-20261129-st-truiden-genk": {
@@ -5524,7 +5776,7 @@
   ],
   "p_score": 0.087,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "0-1"
  },
  "fdcouk-BRA-20261129-botafogo-rj-bahia": {
@@ -5576,7 +5828,7 @@
   ],
   "p_score": 0.138,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "fdcouk-BRA-20261129-coritiba-flamengo-rj": {
@@ -5602,7 +5854,7 @@
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "fdcouk-BRA-20261129-internacional-bragantino": {
@@ -5628,7 +5880,7 @@
   ],
   "p_score": 0.105,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "fdcouk-BRA-20261129-mirassol-athletico-pr": {
@@ -5654,7 +5906,7 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "fdcouk-BRA-20261129-vitoria-santos": {
@@ -5680,7 +5932,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "fdcouk-D2-20261128-dresden-st-pauli": {
@@ -5992,7 +6244,7 @@
   ],
   "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "fdcouk-E2-20261124-blackpool-leicester": {
@@ -7474,7 +7726,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-G1-20261129-aris-olympiakos": {
@@ -7968,7 +8220,7 @@
   ],
   "p_score": 0.095,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "fdcouk-I2-20261129-modena-padova": {
@@ -8072,7 +8324,7 @@
   ],
   "p_score": 0.082,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-JPN-20261125-avispa-fukuoka-yokohama-f-marinos": {
@@ -8566,7 +8818,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-MEX-20261130-guadalajara-chivas-pachuca": {
@@ -8592,7 +8844,7 @@
   ],
   "p_score": 0.115,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "fdcouk-NOR-20261128-bodo-glimt-kfum-oslo": {
@@ -8774,7 +9026,7 @@
   ],
   "p_score": 0.072,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "3-1"
  },
  "fdcouk-NOR-20261130-lillestrom-hamkam": {
@@ -8800,7 +9052,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261128-slask-wroclaw-gks-katowice": {
@@ -8904,7 +9156,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261129-lech-poznan-pogon-szczecin": {
@@ -8982,7 +9234,7 @@
   ],
   "p_score": 0.109,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-0"
  },
  "fdcouk-ROU-20261128-corvinul-farul-constanta": {
@@ -9138,7 +9390,7 @@
   ],
   "p_score": 0.083,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "fdcouk-SC0-20261124-hibernian-dundee": {
@@ -9502,7 +9754,7 @@
   ],
   "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-SP2-20261129-c-diz-cordoba": {
@@ -9606,7 +9858,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-SWE-20261129-degerfors-orgryte": {
@@ -10126,7 +10378,7 @@
   ],
   "p_score": 0.082,
   "pick": "home",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "2-1"
  },
  "fdcouk-T1-20261130-goztep-trabzonspor": {
@@ -10152,7 +10404,7 @@
   ],
   "p_score": 0.089,
   "pick": "away",
-  "predicted_at": "2026-11-29T14:31:36Z",
+  "predicted_at": "2026-11-29T18:05:30Z",
   "score": "1-2"
  },
  "fdcouk-USA-20261125-san-jose-earthquakes-houston-dynamo": {
