@@ -328,6 +328,13 @@
   "settled_at": "2026-11-29T18:05:30Z",
   "status": "final"
  },
+ "560662": {
+  "away_goals": 1,
+  "home_goals": 1,
+  "id": "560662",
+  "settled_at": "2026-12-04T07:42:13Z",
+  "status": "final"
+ },
  "560663": {
   "away_goals": 1,
   "home_goals": 2,
