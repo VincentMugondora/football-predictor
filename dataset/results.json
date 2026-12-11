@@ -4151,6 +4151,11 @@
   "settled_at": "2026-12-11T06:00:53Z",
   "status": "final"
  },
+ "oddsapi-b5f465ecd8f5f2a7cdb74b729ab10b34": {
+  "id": "oddsapi-b5f465ecd8f5f2a7cdb74b729ab10b34",
+  "settled_at": "2026-12-11T17:49:37Z",
+  "status": "no_result"
+ },
  "oddsapi-b7d81ec1a9b52d428c59941a59e294de": {
   "away_goals": 0,
   "home_goals": 1,
