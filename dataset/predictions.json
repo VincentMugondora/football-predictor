@@ -1,4 +1,82 @@
 {
+ "558479": {
+  "away": "Como",
+  "confidence": "low",
+  "date": "2026-12-19T17:00:00Z",
+  "div": "I1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Milan",
+  "id": "558479",
+  "league": "Serie A",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.627,
+   3.808,
+   2.803
+  ],
+  "p": [
+   0.3588,
+   0.3063,
+   0.3349
+  ],
+  "p_score": 0.083,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "558480": {
+  "away": "Parma",
+  "confidence": "medium",
+  "date": "2026-12-19T14:00:00Z",
+  "div": "I1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Sassuolo",
+  "id": "558480",
+  "league": "Serie A",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.889,
+   4.015,
+   4.515
+  ],
+  "p": [
+   0.5227,
+   0.2626,
+   0.2147
+  ],
+  "p_score": 0.097,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "558481": {
+  "away": "Juventus",
+  "confidence": "medium",
+  "date": "2026-12-19T19:45:00Z",
+  "div": "I1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "Roma",
+  "id": "558481",
+  "league": "Serie A",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.057,
+   3.743,
+   4.052
+  ],
+  "p": [
+   0.4945,
+   0.2503,
+   0.2552
+  ],
+  "p_score": 0.091,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
  "558482": {
   "away": "Lazio",
   "confidence": "low",
@@ -11,19 +89,45 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.793,
-   4.175,
-   2.485
+   2.846,
+   4.139,
+   2.456
   ],
   "p": [
-   0.3618,
-   0.2321,
-   0.4061
+   0.3568,
+   0.2305,
+   0.4127
   ],
   "p_score": 0.068,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
+ },
+ "558486": {
+  "away": "Inter",
+  "confidence": "high",
+  "date": "2026-12-18T19:45:00Z",
+  "div": "I1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Lecce",
+  "id": "558486",
+  "league": "Serie A",
+  "margin": 2,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   9.61,
+   6.315,
+   1.356
+  ],
+  "p": [
+   0.0983,
+   0.17,
+   0.7317
+  ],
+  "p_score": 0.091,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "0-2"
  },
  "558489": {
   "away": "Milan",
@@ -37,18 +141,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.432,
-   3.518,
-   3.283
+   2.315,
+   3.572,
+   3.472
   ],
   "p": [
-   0.4079,
-   0.2907,
-   0.3014
+   0.4278,
+   0.2883,
+   0.2839
   ],
-  "p_score": 0.088,
+  "p_score": 0.09,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "558490": {
@@ -63,18 +167,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.673,
-   4.131,
-   6.247
+   1.664,
+   4.127,
+   6.374
   ],
   "p": [
-   0.5873,
-   0.263,
-   0.1497
+   0.5909,
+   0.2623,
+   0.1468
   ],
-  "p_score": 0.115,
+  "p_score": 0.117,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "1-0"
  },
  "558491": {
@@ -131,7 +235,7 @@
  },
  "558493": {
   "away": "Fiorentina",
-  "confidence": "high",
+  "confidence": "medium",
   "date": "2026-12-13T17:00:00Z",
   "div": "I1",
   "first_predicted_at": "2026-12-10T06:02:40Z",
@@ -141,18 +245,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   6.08,
-   4.492,
-   1.632
+   5.743,
+   4.131,
+   1.713
   ],
   "p": [
-   0.1551,
-   0.2414,
-   0.6035
+   0.1704,
+   0.2496,
+   0.58
   ],
   "p_score": 0.099,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "558494": {
@@ -193,18 +297,18 @@
   "margin": 2,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.267,
-   7.64,
-   12.565
+   1.296,
+   7.035,
+   11.555
   ],
   "p": [
-   0.7884,
-   0.133,
-   0.0786
+   0.7723,
+   0.1402,
+   0.0875
   ],
   "p_score": 0.081,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "3-1"
  },
  "558496": {
@@ -219,18 +323,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.468,
-   5.039,
-   8.319
+   1.439,
+   5.3,
+   8.587
   ],
   "p": [
-   0.6855,
-   0.1901,
-   0.1244
+   0.696,
+   0.1865,
+   0.1175
   ],
   "p_score": 0.093,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "558497": {
@@ -245,23 +349,23 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.938,
-   4.091,
-   4.176
+   1.882,
+   4.023,
+   4.544
   ],
   "p": [
-   0.5117,
-   0.2531,
-   0.2352
+   0.5313,
+   0.2487,
+   0.22
   ],
-  "p_score": 0.094,
+  "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "558498": {
   "away": "Roma",
-  "confidence": "medium",
+  "confidence": "low",
   "date": "2026-12-13T11:30:00Z",
   "div": "I1",
   "first_predicted_at": "2026-12-06T13:44:46Z",
@@ -271,18 +375,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.819,
-   3.719,
-   2.131
+   3.423,
+   3.674,
+   2.295
   ],
   "p": [
-   0.272,
-   0.2486,
-   0.4794
+   0.3007,
+   0.2549,
+   0.4444
   ],
-  "p_score": 0.088,
+  "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "558499": {
@@ -961,6 +1065,110 @@
   "predicted_at": "2026-11-22T12:21:16Z",
   "score": "1-2"
  },
+ "558793": {
+  "away": "Sparta Rotterdam",
+  "confidence": "low",
+  "date": "2026-12-19T17:45:00Z",
+  "div": "N1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "For Sittard",
+  "id": "558793",
+  "league": "Eredivisie",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.585,
+   3.799,
+   2.858
+  ],
+  "p": [
+   0.3858,
+   0.2654,
+   0.3488
+  ],
+  "p_score": 0.081,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "558794": {
+  "away": "Willem II",
+  "confidence": "low",
+  "date": "2026-12-18T19:00:00Z",
+  "div": "N1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Telstar",
+  "id": "558794",
+  "league": "Eredivisie",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.304,
+   3.458,
+   3.614
+  ],
+  "p": [
+   0.4476,
+   0.2622,
+   0.2902
+  ],
+  "p_score": 0.088,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "558799": {
+  "away": "Heerenveen",
+  "confidence": "low",
+  "date": "2026-12-19T20:00:00Z",
+  "div": "N1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "Utrecht",
+  "id": "558799",
+  "league": "Eredivisie",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   3.115,
+   4.036,
+   2.319
+  ],
+  "p": [
+   0.3285,
+   0.2327,
+   0.4388
+  ],
+  "p_score": 0.073,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "558800": {
+  "away": "AZ Alkmaar",
+  "confidence": "medium",
+  "date": "2026-12-19T15:30:00Z",
+  "div": "N1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Excelsior",
+  "id": "558800",
+  "league": "Eredivisie",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   4.985,
+   4.419,
+   1.745
+  ],
+  "p": [
+   0.1892,
+   0.2492,
+   0.5616
+  ],
+  "p_score": 0.098,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
  "558801": {
   "away": "Cambuur",
   "confidence": "high",
@@ -970,22 +1178,22 @@
   "home": "Ajax",
   "id": "558801",
   "league": "Eredivisie",
-  "margin": 1,
+  "margin": 2,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.422,
-   6.197,
-   7.394
+   1.402,
+   6.23,
+   7.924
   ],
   "p": [
-   0.6954,
-   0.1773,
-   0.1273
+   0.707,
+   0.173,
+   0.12
   ],
-  "p_score": 0.087,
+  "p_score": 0.081,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
-  "score": "2-1"
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "3-1"
  },
  "558802": {
   "away": "Excelsior",
@@ -999,18 +1207,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.302,
-   3.811,
-   3.299
+   2.559,
+   3.579,
+   3.032
   ],
   "p": [
-   0.4246,
-   0.2821,
-   0.2933
+   0.3873,
+   0.2865,
+   0.3262
   ],
-  "p_score": 0.089,
+  "p_score": 0.085,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "558803": {
@@ -1025,18 +1233,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.505,
-   4.31,
-   2.072
+   3.573,
+   4.126,
+   2.093
   ],
   "p": [
-   0.2841,
+   0.2839,
    0.2344,
-   0.4815
+   0.4817
   ],
   "p_score": 0.081,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "558804": {
@@ -1074,22 +1282,22 @@
   "home": "PSV Eindhoven",
   "id": "558805",
   "league": "Eredivisie",
-  "margin": 3,
+  "margin": 2,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.126,
-   13.498,
-   26.477
+   1.183,
+   10.442,
+   17.015
   ],
   "p": [
-   0.8831,
-   0.0842,
-   0.0327
+   0.8399,
+   0.1069,
+   0.0532
   ],
-  "p_score": 0.096,
+  "p_score": 0.079,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
-  "score": "3-0"
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "3-1"
  },
  "558806": {
   "away": "Den Haag",
@@ -1103,18 +1311,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.784,
-   3.779,
-   2.659
+   3.331,
+   3.752,
+   2.308
   ],
   "p": [
-   0.353,
-   0.2771,
-   0.3699
+   0.2978,
+   0.2714,
+   0.4308
   ],
-  "p_score": 0.082,
+  "p_score": 0.088,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "558807": {
@@ -1129,18 +1337,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.707,
-   4.679,
-   4.988
+   1.712,
+   4.541,
+   5.112
   ],
   "p": [
-   0.5711,
-   0.2432,
-   0.1857
+   0.573,
+   0.2426,
+   0.1844
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "558809": {
@@ -1155,18 +1363,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.758,
-   4.613,
-   4.664
+   2.056,
+   3.148,
+   5.105
   ],
   "p": [
-   0.5685,
-   0.2173,
-   0.2142
+   0.5322,
+   0.2261,
+   0.2417
   ],
-  "p_score": 0.087,
+  "p_score": 0.085,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "558810": {
@@ -1649,18 +1857,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.293,
-   3.72,
-   3.389
+   2.273,
+   3.621,
+   3.521
   ],
   "p": [
-   0.4395,
-   0.2621,
-   0.2984
+   0.4468,
+   0.2623,
+   0.2909
   ],
-  "p_score": 0.087,
+  "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "559595": {
@@ -1675,18 +1883,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.485,
-   3.829,
-   2.972
+   2.555,
+   3.697,
+   2.958
   ],
   "p": [
-   0.3966,
-   0.2728,
-   0.3306
+   0.39,
+   0.2733,
+   0.3367
   ],
-  "p_score": 0.084,
+  "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "559596": {
@@ -1727,18 +1935,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   4.103,
-   3.824,
-   2.021
+   4.449,
+   3.767,
+   1.962
   ],
   "p": [
-   0.2476,
-   0.2538,
-   0.4986
+   0.2329,
+   0.2493,
+   0.5178
   ],
-  "p_score": 0.092,
+  "p_score": 0.094,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "1-2"
  },
  "559598": {
@@ -1753,18 +1961,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.827,
-   4.017,
-   4.911
+   1.878,
+   3.963,
+   4.645
   ],
   "p": [
-   0.5438,
-   0.2561,
-   0.2001
+   0.5284,
+   0.2604,
+   0.2112
   ],
-  "p_score": 0.098,
+  "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "559599": {
@@ -1779,18 +1987,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.011,
-   3.433,
-   2.655
+   2.977,
+   3.395,
+   2.706
   ],
   "p": [
-   0.3279,
-   0.2997,
-   0.3724
+   0.3332,
+   0.3,
+   0.3668
   ],
-  "p_score": 0.085,
+  "p_score": 0.084,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "1-2"
  },
  "559600": {
@@ -1805,18 +2013,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.463,
-   3.867,
-   2.982
+   2.406,
+   3.826,
+   3.096
   ],
   "p": [
-   0.4136,
-   0.2435,
-   0.3429
+   0.4244,
+   0.2439,
+   0.3317
   ],
-  "p_score": 0.075,
+  "p_score": 0.077,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "559601": {
@@ -1831,18 +2039,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.247,
-   3.273,
-   2.587
+   3.248,
+   3.223,
+   2.619
   ],
   "p": [
-   0.2916,
-   0.3382,
-   0.3702
+   0.2929,
+   0.3402,
+   0.3669
   ],
-  "p_score": 0.103,
+  "p_score": 0.104,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "0-1"
  },
  "559602": {
@@ -3209,18 +3417,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   4.106,
-   3.265,
-   2.221
+   4.033,
+   3.276,
+   2.238
   ],
   "p": [
-   0.2357,
-   0.3219,
-   0.4424
+   0.2393,
+   0.3226,
+   0.4381
   ],
-  "p_score": 0.113,
+  "p_score": 0.112,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "0-1"
  },
  "560683": {
@@ -3235,18 +3443,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.424,
-   3.961,
-   2.195
+   3.371,
+   3.975,
+   2.214
   ],
   "p": [
-   0.2932,
-   0.2502,
-   0.4566
+   0.2972,
+   0.2506,
+   0.4522
   ],
-  "p_score": 0.085,
+  "p_score": 0.084,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "560684": {
@@ -3261,18 +3469,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   4.802,
-   3.963,
-   1.854
+   4.938,
+   3.762,
+   1.881
   ],
   "p": [
-   0.1969,
-   0.2751,
-   0.528
+   0.1978,
+   0.2752,
+   0.527
   ],
   "p_score": 0.098,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "560685": {
@@ -3287,18 +3495,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.801,
-   4.047,
-   5.059
+   1.813,
+   4.014,
+   5.018
   ],
   "p": [
-   0.5465,
-   0.2647,
-   0.1888
+   0.5432,
+   0.2659,
+   0.1909
   ],
-  "p_score": 0.099,
+  "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "560686": {
@@ -3339,18 +3547,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.992,
-   3.687,
-   2.091
+   4.314,
+   3.843,
+   1.969
   ],
   "p": [
-   0.2586,
-   0.255,
-   0.4864
+   0.2376,
+   0.2488,
+   0.5136
   ],
-  "p_score": 0.091,
+  "p_score": 0.093,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "560688": {
@@ -3365,18 +3573,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.668,
-   4.245,
-   6.065
+   1.704,
+   4.133,
+   5.847
   ],
   "p": [
-   0.5878,
-   0.2591,
-   0.1531
+   0.5763,
+   0.2632,
+   0.1605
   ],
-  "p_score": 0.109,
+  "p_score": 0.107,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-0"
  },
  "560689": {
@@ -3456,6 +3664,136 @@
   "pick": "away",
   "predicted_at": "2026-12-11T17:49:37Z",
   "score": "1-2"
+ },
+ "560692": {
+  "away": "Fulham",
+  "confidence": "medium",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E0",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Leeds",
+  "id": "560692",
+  "league": "Premier League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.869,
+   3.902,
+   4.792
+  ],
+  "p": [
+   0.5135,
+   0.2993,
+   0.1872
+  ],
+  "p_score": 0.122,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "560695": {
+  "away": "Newcastle",
+  "confidence": "medium",
+  "date": "2026-12-19T12:30:00Z",
+  "div": "E0",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Brentford",
+  "id": "560695",
+  "league": "Premier League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.005,
+   4.059,
+   3.925
+  ],
+  "p": [
+   0.4859,
+   0.2722,
+   0.2419
+  ],
+  "p_score": 0.095,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "560696": {
+  "away": "Hull",
+  "confidence": "high",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E0",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Man City",
+  "id": "560696",
+  "league": "Premier League",
+  "margin": 2,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.25,
+   7.877,
+   13.751
+  ],
+  "p": [
+   0.7911,
+   0.1453,
+   0.0636
+  ],
+  "p_score": 0.109,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-0"
+ },
+ "560698": {
+  "away": "Coventry",
+  "confidence": "high",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E0",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Bournemouth",
+  "id": "560698",
+  "league": "Premier League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.501,
+   5.083,
+   7.299
+  ],
+  "p": [
+   0.659,
+   0.2113,
+   0.1297
+  ],
+  "p_score": 0.098,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "560700": {
+  "away": "Tottenham",
+  "confidence": "medium",
+  "date": "2026-12-19T17:30:00Z",
+  "div": "E0",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "Liverpool",
+  "id": "560700",
+  "league": "Premier League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.942,
+   4.123,
+   4.123
+  ],
+  "p": [
+   0.4947,
+   0.283,
+   0.2223
+  ],
+  "p_score": 0.096,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
  },
  "561953": {
   "away": "Preston",
@@ -4873,18 +5211,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.586,
-   3.992,
-   2.125
+   3.655,
+   3.756,
+   2.173
   ],
   "p": [
-   0.2659,
-   0.2764,
-   0.4577
+   0.2682,
+   0.277,
+   0.4548
   ],
-  "p_score": 0.093,
+  "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "562008": {
@@ -5015,6 +5353,318 @@
   "p_score": 0.077,
   "pick": "away",
   "predicted_at": "2026-12-11T17:49:37Z",
+  "score": "1-2"
+ },
+ "562013": {
+  "away": "Portsmouth",
+  "confidence": "high",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Middlesbrough",
+  "id": "562013",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.534,
+   4.847,
+   7.059
+  ],
+  "p": [
+   0.6354,
+   0.2395,
+   0.1251
+  ],
+  "p_score": 0.113,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "562014": {
+  "away": "Cardiff",
+  "confidence": "low",
+  "date": "2026-12-19T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Bristol City",
+  "id": "562014",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.802,
+   3.767,
+   2.648
+  ],
+  "p": [
+   0.36,
+   0.2592,
+   0.3808
+  ],
+  "p_score": 0.078,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "562015": {
+  "away": "Wolves",
+  "confidence": "low",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Norwich",
+  "id": "562015",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.839,
+   2.969,
+   3.216
+  ],
+  "p": [
+   0.3716,
+   0.2981,
+   0.3303
+  ],
+  "p_score": 0.084,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562016": {
+  "away": "Charlton",
+  "confidence": "medium",
+  "date": "2026-12-19T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Millwall",
+  "id": "562016",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.916,
+   3.901,
+   4.511
+  ],
+  "p": [
+   0.5133,
+   0.2736,
+   0.2131
+  ],
+  "p_score": 0.097,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562017": {
+  "away": "Stoke",
+  "confidence": "low",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Burnley",
+  "id": "562017",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.677,
+   3.511,
+   2.927
+  ],
+  "p": [
+   0.367,
+   0.298,
+   0.335
+  ],
+  "p_score": 0.084,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562018": {
+  "away": "Lincoln",
+  "confidence": "low",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Derby",
+  "id": "562018",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.652,
+   3.227,
+   3.195
+  ],
+  "p": [
+   0.3845,
+   0.295,
+   0.3205
+  ],
+  "p_score": 0.086,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562019": {
+  "away": "QPR",
+  "confidence": "low",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Wrexham",
+  "id": "562019",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.559,
+   3.781,
+   2.901
+  ],
+  "p": [
+   0.3654,
+   0.3153,
+   0.3193
+  ],
+  "p_score": 0.083,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562020": {
+  "away": "Blackburn",
+  "confidence": "medium",
+  "date": "2026-12-19T15:00:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Southampton",
+  "id": "562020",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.67,
+   4.571,
+   5.485
+  ],
+  "p": [
+   0.5882,
+   0.2402,
+   0.1716
+  ],
+  "p_score": 0.099,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562021": {
+  "away": "Sheffield Utd",
+  "confidence": "medium",
+  "date": "2026-12-18T20:00:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "West Brom",
+  "id": "562021",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.03,
+   3.669,
+   4.257
+  ],
+  "p": [
+   0.4871,
+   0.2834,
+   0.2295
+  ],
+  "p_score": 0.096,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562022": {
+  "away": "West Ham",
+  "confidence": "low",
+  "date": "2026-12-19T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Birmingham",
+  "id": "562022",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.907,
+   3.739,
+   2.574
+  ],
+  "p": [
+   0.3397,
+   0.2761,
+   0.3842
+  ],
+  "p_score": 0.083,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "562023": {
+  "away": "Preston",
+  "confidence": "medium",
+  "date": "2026-12-19T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Swansea",
+  "id": "562023",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.904,
+   5.03,
+   3.622
+  ],
+  "p": [
+   0.4902,
+   0.2687,
+   0.2411
+  ],
+  "p_score": 0.095,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "562024": {
+  "away": "Bolton",
+  "confidence": "low",
+  "date": "2026-12-19T12:30:00Z",
+  "div": "E1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Watford",
+  "id": "562024",
+  "league": "Championship",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.81,
+   3.685,
+   2.683
+  ],
+  "p": [
+   0.352,
+   0.2791,
+   0.3689
+  ],
+  "p_score": 0.082,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "564698": {
@@ -5701,18 +6351,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.699,
-   3.273,
-   3.087
+   2.716,
+   3.261,
+   3.076
   ],
   "p": [
-   0.3608,
-   0.325,
-   0.3142
+   0.3595,
+   0.324,
+   0.3165
   ],
-  "p_score": 0.088,
+  "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-0"
  },
  "564779": {
@@ -5753,18 +6403,18 @@
   "margin": 2,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.143,
-   11.965,
-   23.934
+   1.144,
+   12.149,
+   22.932
   ],
   "p": [
-   0.8678,
-   0.0974,
-   0.0348
+   0.866,
+   0.0984,
+   0.0356
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-0"
  },
  "564781": {
@@ -5779,18 +6429,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.563,
-   3.614,
-   2.259
+   3.622,
+   3.622,
+   2.233
   ],
   "p": [
-   0.2756,
-   0.2869,
-   0.4375
+   0.2754,
+   0.2775,
+   0.4471
   ],
   "p_score": 0.091,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "564782": {
@@ -5883,18 +6533,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.525,
-   5.431,
-   6.236
+   1.47,
+   5.706,
+   6.914
   ],
   "p": [
-   0.6585,
-   0.1783,
-   0.1632
+   0.6825,
+   0.1706,
+   0.1469
   ],
   "p_score": 0.077,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "564786": {
@@ -5909,18 +6559,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.629,
-   4.332,
-   6.447
+   1.59,
+   4.438,
+   6.858
   ],
   "p": [
-   0.6066,
-   0.2456,
-   0.1478
+   0.6217,
+   0.2396,
+   0.1387
   ],
-  "p_score": 0.099,
+  "p_score": 0.101,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-0"
  },
  "564787": {
@@ -5935,18 +6585,122 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.361,
-   5.849,
-   10.588
+   1.431,
+   5.24,
+   9.069
   ],
   "p": [
-   0.7288,
-   0.1826,
-   0.0886
+   0.6959,
+   0.1968,
+   0.1073
   ],
-  "p_score": 0.093,
+  "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "564791": {
+  "away": "Espanyol",
+  "confidence": "low",
+  "date": "2026-12-19T15:15:00Z",
+  "div": "SP1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Valencia",
+  "id": "564791",
+  "league": "La Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.338,
+   3.411,
+   3.583
+  ],
+  "p": [
+   0.4173,
+   0.314,
+   0.2687
+  ],
+  "p_score": 0.094,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "564792": {
+  "away": "Villarreal",
+  "confidence": "low",
+  "date": "2026-12-19T17:30:00Z",
+  "div": "SP1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "Osasuna",
+  "id": "564792",
+  "league": "La Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.965,
+   3.793,
+   2.506
+  ],
+  "p": [
+   0.325,
+   0.2882,
+   0.3868
+  ],
+  "p_score": 0.086,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "564793": {
+  "away": "Real Sociedad",
+  "confidence": "high",
+  "date": "2026-12-19T20:00:00Z",
+  "div": "SP1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "Barcelona",
+  "id": "564793",
+  "league": "La Liga",
+  "margin": 3,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.174,
+   11.088,
+   17.233
+  ],
+  "p": [
+   0.8528,
+   0.0882,
+   0.059
+  ],
+  "p_score": 0.068,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "4-1"
+ },
+ "564797": {
+  "away": "Santander",
+  "confidence": "high",
+  "date": "2026-12-19T13:00:00Z",
+  "div": "SP1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Sevilla",
+  "id": "564797",
+  "league": "La Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.562,
+   5.015,
+   6.234
+  ],
+  "p": [
+   0.6385,
+   0.2028,
+   0.1587
+  ],
+  "p_score": 0.092,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "564855": {
@@ -6559,18 +7313,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.973,
-   4.391,
-   1.921
+   3.929,
+   4.231,
+   1.964
   ],
   "p": [
-   0.2494,
-   0.2323,
-   0.5183
+   0.2561,
+   0.2332,
+   0.5107
   ],
-  "p_score": 0.086,
+  "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "565886": {
@@ -6663,18 +7417,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.528,
-   3.755,
+   2.629,
+   3.554,
    2.957
   ],
   "p": [
-   0.3852,
-   0.287,
-   0.3278
+   0.3781,
+   0.286,
+   0.3359
   ],
-  "p_score": 0.085,
+  "p_score": 0.084,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "565890": {
@@ -6715,18 +7469,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.957,
-   4.426,
-   1.918
+   3.679,
+   4.401,
+   1.996
   ],
   "p": [
-   0.2498,
-   0.2318,
-   0.5184
+   0.268,
+   0.2348,
+   0.4972
   ],
-  "p_score": 0.086,
+  "p_score": 0.084,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "565892": {
@@ -6754,6 +7508,162 @@
   "pick": "away",
   "predicted_at": "2026-12-11T17:49:37Z",
   "score": "1-2"
+ },
+ "565894": {
+  "away": "Werder Bremen",
+  "confidence": "high",
+  "date": "2026-12-18T19:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Bayern Munich",
+  "id": "565894",
+  "league": "Bundesliga",
+  "margin": 2,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.349,
+   6.725,
+   9.082
+  ],
+  "p": [
+   0.738,
+   0.155,
+   0.107
+  ],
+  "p_score": 0.081,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "3-1"
+ },
+ "565895": {
+  "away": "Hamburg",
+  "confidence": "medium",
+  "date": "2026-12-19T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Elversberg",
+  "id": "565895",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.952,
+   4.162,
+   4.043
+  ],
+  "p": [
+   0.5151,
+   0.2347,
+   0.2502
+  ],
+  "p_score": 0.087,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "565896": {
+  "away": "Eintracht Frankfurt",
+  "confidence": "high",
+  "date": "2026-12-19T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Bayer Leverkusen",
+  "id": "565896",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.591,
+   5.438,
+   5.335
+  ],
+  "p": [
+   0.6281,
+   0.185,
+   0.1869
+  ],
+  "p_score": 0.074,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "565898": {
+  "away": "Dortmund",
+  "confidence": "low",
+  "date": "2026-12-19T17:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "RB Leipzig",
+  "id": "565898",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.373,
+   4.427,
+   2.836
+  ],
+  "p": [
+   0.4061,
+   0.2567,
+   0.3372
+  ],
+  "p_score": 0.08,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "565899": {
+  "away": "K\u00f6ln",
+  "confidence": "medium",
+  "date": "2026-12-19T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Mainz 05",
+  "id": "565899",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.892,
+   4.293,
+   4.19
+  ],
+  "p": [
+   0.5186,
+   0.2526,
+   0.2288
+  ],
+  "p_score": 0.095,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "565901": {
+  "away": "Paderborn",
+  "confidence": "medium",
+  "date": "2026-12-19T14:30:00Z",
+  "div": "D1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Augsburg",
+  "id": "565901",
+  "league": "Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.788,
+   4.606,
+   4.47
+  ],
+  "p": [
+   0.5607,
+   0.2141,
+   0.2252
+  ],
+  "p_score": 0.083,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
  },
  "567356": {
   "away": "Estrela",
@@ -7287,18 +8197,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   4.87,
-   4.035,
-   1.829
+   4.829,
+   3.957,
+   1.851
   ],
   "p": [
-   0.1901,
-   0.2785,
-   0.5314
+   0.1935,
+   0.2799,
+   0.5266
   ],
-  "p_score": 0.102,
+  "p_score": 0.101,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "0-1"
  },
  "567377": {
@@ -7313,19 +8223,19 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   2.431,
-   3.305,
-   3.495
+   2.31,
+   3.261,
+   3.839
   ],
   "p": [
-   0.4071,
-   0.311,
-   0.2819
+   0.433,
+   0.3064,
+   0.2606
   ],
-  "p_score": 0.088,
+  "p_score": 0.091,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
-  "score": "2-1"
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
  },
  "567378": {
   "away": "Alverca",
@@ -7340,17 +8250,17 @@
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
    2.054,
-   3.641,
-   4.191
+   3.61,
+   4.236
   ],
   "p": [
-   0.4772,
-   0.2939,
-   0.2289
+   0.4787,
+   0.2935,
+   0.2278
   ],
-  "p_score": 0.094,
+  "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "567379": {
@@ -7365,18 +8275,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   3.417,
-   3.195,
-   2.536
+   3.358,
+   3.19,
+   2.572
   ],
   "p": [
-   0.2905,
-   0.3173,
-   0.3922
+   0.2956,
+   0.3177,
+   0.3867
   ],
-  "p_score": 0.089,
+  "p_score": 0.088,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "0-1"
  },
  "567380": {
@@ -7417,18 +8327,18 @@
   "margin": 1,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.505,
-   5.224,
-   6.931
+   1.498,
+   5.209,
+   7.124
   ],
   "p": [
-   0.6561,
-   0.208,
-   0.1359
+   0.6603,
+   0.2066,
+   0.1331
   ],
-  "p_score": 0.097,
+  "p_score": 0.096,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "567382": {
@@ -7443,19 +8353,67 @@
   "margin": 2,
   "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
   "odds": [
-   1.159,
-   10.321,
-   24.934
+   1.152,
+   10.944,
+   24.578
   ],
   "p": [
-   0.8542,
-   0.1146,
-   0.0312
+   0.8572,
+   0.1128,
+   0.03
   ],
-  "p_score": 0.141,
+  "p_score": 0.143,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-0"
+ },
+ "567388": {
+  "away": "Gil Vicente",
+  "confidence": "low",
+  "date": "2026-12-19T18:00:00Z",
+  "div": "P1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "Alverca",
+  "id": "567388",
+  "league": "Primeira Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.643,
+   3.358,
+   3.087
+  ],
+  "p": [
+   0.3667,
+   0.3211,
+   0.3122
+  ],
+  "p_score": 0.086,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "567391": {
+  "away": "Casa Pia",
+  "confidence": "medium",
+  "date": "2026-12-19T20:30:00Z",
+  "div": "P1",
+  "first_predicted_at": "2026-12-13T08:37:22Z",
+  "home": "Arouca",
+  "id": "567391",
+  "league": "Primeira Liga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": null,
+  "p": [
+   0.5057,
+   0.2887,
+   0.2056
+  ],
+  "p_score": 0.102,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
  },
  "575280": {
   "away": "Real Madrid",
@@ -8416,7 +9374,7 @@
   ],
   "p_score": 0.096,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "1-2"
  },
  "fdcouk-AUT-20261128-a-lustenau-sk-rapid": {
@@ -8676,7 +9634,7 @@
   ],
   "p_score": 0.099,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-0"
  },
  "fdcouk-AUT-20261212-tirol-altach": {
@@ -8728,7 +9686,7 @@
   ],
   "p_score": 0.099,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "fdcouk-AUT-20261213-lask-austria-vienna": {
@@ -8754,7 +9712,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-AUT-20261213-salzburg-wolfsberger-ac": {
@@ -8780,7 +9738,7 @@
   ],
   "p_score": 0.08,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "3-1"
  },
  "fdcouk-B1-20261128-cercle-brugge-mechelen": {
@@ -8989,6 +9947,188 @@
   "p_score": 0.094,
   "pick": "away",
   "predicted_at": "2026-11-29T14:31:36Z",
+  "score": "1-2"
+ },
+ "fdcouk-B1-20261212-beveren-cercle-brugge": {
+  "away": "Cercle Brugge",
+  "confidence": "low",
+  "date": "2026-12-12T19:45:00Z",
+  "div": "B1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Beveren",
+  "id": "fdcouk-B1-20261212-beveren-cercle-brugge",
+  "league": "Belgian Pro League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.54,
+   3.769,
+   2.933
+  ],
+  "p": [
+   0.3873,
+   0.2782,
+   0.3345
+  ],
+  "p_score": 0.084,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-B1-20261212-raal-la-louviere-antwerp": {
+  "away": "Antwerp",
+  "confidence": "low",
+  "date": "2026-12-12T17:15:00Z",
+  "div": "B1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "RAAL La Louviere",
+  "id": "fdcouk-B1-20261212-raal-la-louviere-antwerp",
+  "league": "Belgian Pro League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.46,
+   3.618,
+   3.153
+  ],
+  "p": [
+   0.4033,
+   0.2827,
+   0.314
+  ],
+  "p_score": 0.087,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-B1-20261212-waregem-standard": {
+  "away": "Standard",
+  "confidence": "low",
+  "date": "2026-12-12T19:45:00Z",
+  "div": "B1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Waregem",
+  "id": "fdcouk-B1-20261212-waregem-standard",
+  "league": "Belgian Pro League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.673,
+   3.696,
+   2.815
+  ],
+  "p": [
+   0.3703,
+   0.2782,
+   0.3515
+  ],
+  "p_score": 0.082,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-B1-20261213-anderlecht-charleroi": {
+  "away": "Charleroi",
+  "confidence": "medium",
+  "date": "2026-12-13T12:30:00Z",
+  "div": "B1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Anderlecht",
+  "id": "fdcouk-B1-20261213-anderlecht-charleroi",
+  "league": "Belgian Pro League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.864,
+   4.119,
+   4.531
+  ],
+  "p": [
+   0.5313,
+   0.2533,
+   0.2154
+  ],
+  "p_score": 0.096,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-B1-20261213-club-brugge-westerlo": {
+  "away": "Westerlo",
+  "confidence": "high",
+  "date": "2026-12-13T15:00:00Z",
+  "div": "B1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Club Brugge",
+  "id": "fdcouk-B1-20261213-club-brugge-westerlo",
+  "league": "Belgian Pro League",
+  "margin": 2,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.234,
+   8.769,
+   13.255
+  ],
+  "p": [
+   0.8103,
+   0.1144,
+   0.0753
+  ],
+  "p_score": 0.075,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "3-1"
+ },
+ "fdcouk-B1-20261213-gent-st-truiden": {
+  "away": "St Truiden",
+  "confidence": "low",
+  "date": "2026-12-13T18:15:00Z",
+  "div": "B1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Gent",
+  "id": "fdcouk-B1-20261213-gent-st-truiden",
+  "league": "Belgian Pro League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.345,
+   3.736,
+   3.269
+  ],
+  "p": [
+   0.4251,
+   0.2703,
+   0.3046
+  ],
+  "p_score": 0.087,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-B1-20261213-mechelen-st-gilloise": {
+  "away": "St. Gilloise",
+  "confidence": "high",
+  "date": "2026-12-13T17:30:00Z",
+  "div": "B1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Mechelen",
+  "id": "fdcouk-B1-20261213-mechelen-st-gilloise",
+  "league": "Belgian Pro League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   8.053,
+   5.162,
+   1.466
+  ],
+  "p": [
+   0.1195,
+   0.203,
+   0.6775
+  ],
+  "p_score": 0.097,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "fdcouk-BRA-20261124-chapecoense-sc-palmeiras": {
@@ -9770,6 +10910,110 @@
   "pick": "home",
   "predicted_at": "2026-12-06T06:14:05Z",
   "score": "2-1"
+ },
+ "fdcouk-D2-20261212-dresden-cottbus": {
+  "away": "Cottbus",
+  "confidence": "medium",
+  "date": "2026-12-12T19:30:00Z",
+  "div": "D2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Dresden",
+  "id": "fdcouk-D2-20261212-dresden-cottbus",
+  "league": "2. Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.914,
+   4.402,
+   3.993
+  ],
+  "p": [
+   0.5067,
+   0.2587,
+   0.2346
+  ],
+  "p_score": 0.095,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-D2-20261213-bochum-heidenheim": {
+  "away": "Heidenheim",
+  "confidence": "low",
+  "date": "2026-12-13T12:30:00Z",
+  "div": "D2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Bochum",
+  "id": "fdcouk-D2-20261213-bochum-heidenheim",
+  "league": "2. Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.225,
+   4.198,
+   3.201
+  ],
+  "p": [
+   0.4307,
+   0.2756,
+   0.2937
+  ],
+  "p_score": 0.089,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-D2-20261213-greuther-furth-wolfsburg": {
+  "away": "Wolfsburg",
+  "confidence": "medium",
+  "date": "2026-12-13T12:30:00Z",
+  "div": "D2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Greuther Furth",
+  "id": "fdcouk-D2-20261213-greuther-furth-wolfsburg",
+  "league": "2. Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   3.732,
+   4.354,
+   1.99
+  ],
+  "p": [
+   0.2567,
+   0.252,
+   0.4913
+  ],
+  "p_score": 0.091,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "fdcouk-D2-20261213-osnabruck-st-pauli": {
+  "away": "St Pauli",
+  "confidence": "medium",
+  "date": "2026-12-13T12:30:00Z",
+  "div": "D2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Osnabruck",
+  "id": "fdcouk-D2-20261213-osnabruck-st-pauli",
+  "league": "2. Bundesliga",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   3.807,
+   3.807,
+   2.107
+  ],
+  "p": [
+   0.2429,
+   0.3023,
+   0.4548
+  ],
+  "p_score": 0.095,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "0-1"
  },
  "fdcouk-DNK-20261129-fc-copenhagen-midtjylland": {
   "away": "Midtjylland",
@@ -11461,6 +12705,58 @@
   "predicted_at": "2026-12-06T13:44:46Z",
   "score": "1-2"
  },
+ "fdcouk-F2-20261212-metz-reims": {
+  "away": "Reims",
+  "confidence": "low",
+  "date": "2026-12-12T19:00:00Z",
+  "div": "F2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Metz",
+  "id": "fdcouk-F2-20261212-metz-reims",
+  "league": "Ligue 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.575,
+   3.957,
+   2.786
+  ],
+  "p": [
+   0.3762,
+   0.277,
+   0.3468
+  ],
+  "p_score": 0.083,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-F2-20261214-sochaux-montpellier": {
+  "away": "Montpellier",
+  "confidence": "low",
+  "date": "2026-12-14T19:45:00Z",
+  "div": "F2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Sochaux",
+  "id": "fdcouk-F2-20261214-sochaux-montpellier",
+  "league": "Ligue 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   3.741,
+   3.378,
+   2.29
+  ],
+  "p": [
+   0.2663,
+   0.2981,
+   0.4356
+  ],
+  "p_score": 0.091,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
  "fdcouk-G1-20261128-iraklis-panetolikos": {
   "away": "Panetolikos",
   "confidence": "medium",
@@ -11798,6 +13094,110 @@
   "pick": "away",
   "predicted_at": "2026-12-06T13:44:46Z",
   "score": "0-1"
+ },
+ "fdcouk-G1-20261213-aek-volos-nfc": {
+  "away": "Volos NFC",
+  "confidence": "high",
+  "date": "2026-12-13T17:00:00Z",
+  "div": "G1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "AEK",
+  "id": "fdcouk-G1-20261213-aek-volos-nfc",
+  "league": "Greek Super League",
+  "margin": 2,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.168,
+   9.838,
+   23.571
+  ],
+  "p": [
+   0.8489,
+   0.1157,
+   0.0354
+  ],
+  "p_score": 0.13,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-0"
+ },
+ "fdcouk-G1-20261213-atromitos-olympiakos": {
+  "away": "Olympiakos",
+  "confidence": "high",
+  "date": "2026-12-13T15:00:00Z",
+  "div": "G1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Atromitos",
+  "id": "fdcouk-G1-20261213-atromitos-olympiakos",
+  "league": "Greek Super League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   10.374,
+   4.876,
+   1.432
+  ],
+  "p": [
+   0.0912,
+   0.2155,
+   0.6933
+  ],
+  "p_score": 0.123,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "0-1"
+ },
+ "fdcouk-G1-20261213-paok-panathinaikos": {
+  "away": "Panathinaikos",
+  "confidence": "low",
+  "date": "2026-12-13T17:30:00Z",
+  "div": "G1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "PAOK",
+  "id": "fdcouk-G1-20261213-paok-panathinaikos",
+  "league": "Greek Super League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   3.037,
+   3.665,
+   2.513
+  ],
+  "p": [
+   0.3149,
+   0.3015,
+   0.3836
+  ],
+  "p_score": 0.086,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "fdcouk-G1-20261214-kifisia-ofi-crete": {
+  "away": "OFI Crete",
+  "confidence": "low",
+  "date": "2026-12-14T17:00:00Z",
+  "div": "G1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Kifisia",
+  "id": "fdcouk-G1-20261214-kifisia-ofi-crete",
+  "league": "Greek Super League",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.401,
+   3.535,
+   3.326
+  ],
+  "p": [
+   0.4239,
+   0.2681,
+   0.308
+  ],
+  "p_score": 0.087,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
  },
  "fdcouk-I2-20261124-benevento-empoli": {
   "away": "Empoli",
@@ -12423,6 +13823,162 @@
   "predicted_at": "2026-12-06T13:44:46Z",
   "score": "2-1"
  },
+ "fdcouk-I2-20261212-sampdoria-vicenza": {
+  "away": "Vicenza",
+  "confidence": "medium",
+  "date": "2026-12-12T18:30:00Z",
+  "div": "I2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Sampdoria",
+  "id": "fdcouk-I2-20261212-sampdoria-vicenza",
+  "league": "Serie B",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.911,
+   3.596,
+   5.034
+  ],
+  "p": [
+   0.5319,
+   0.2608,
+   0.2073
+  ],
+  "p_score": 0.098,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-I2-20261213-avellino-empoli": {
+  "away": "Empoli",
+  "confidence": "medium",
+  "date": "2026-12-13T16:15:00Z",
+  "div": "I2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Avellino",
+  "id": "fdcouk-I2-20261213-avellino-empoli",
+  "league": "Serie B",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.834,
+   3.953,
+   4.954
+  ],
+  "p": [
+   0.5464,
+   0.2505,
+   0.2031
+  ],
+  "p_score": 0.097,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-I2-20261213-cremonese-carrarese": {
+  "away": "Carrarese",
+  "confidence": "low",
+  "date": "2026-12-13T14:00:00Z",
+  "div": "I2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Cremonese",
+  "id": "fdcouk-I2-20261213-cremonese-carrarese",
+  "league": "Serie B",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.36,
+   3.161,
+   3.846
+  ],
+  "p": [
+   0.4265,
+   0.3106,
+   0.2629
+  ],
+  "p_score": 0.093,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "fdcouk-I2-20261213-modena-catanzaro": {
+  "away": "Catanzaro",
+  "confidence": "high",
+  "date": "2026-12-13T18:30:00Z",
+  "div": "I2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Modena",
+  "id": "fdcouk-I2-20261213-modena-catanzaro",
+  "league": "Serie B",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.572,
+   4.537,
+   6.964
+  ],
+  "p": [
+   0.6387,
+   0.2151,
+   0.1462
+  ],
+  "p_score": 0.097,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-I2-20261213-sudtirol-hellas-verona": {
+  "away": "Hellas Verona",
+  "confidence": "medium",
+  "date": "2026-12-13T14:00:00Z",
+  "div": "I2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Sudtirol",
+  "id": "fdcouk-I2-20261213-sudtirol-hellas-verona",
+  "league": "Serie B",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   4.137,
+   3.561,
+   2.095
+  ],
+  "p": [
+   0.2325,
+   0.2993,
+   0.4682
+  ],
+  "p_score": 0.097,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "0-1"
+ },
+ "fdcouk-I2-20261213-virtus-entella-arezzo": {
+  "away": "Arezzo",
+  "confidence": "medium",
+  "date": "2026-12-13T14:00:00Z",
+  "div": "I2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Virtus Entella",
+  "id": "fdcouk-I2-20261213-virtus-entella-arezzo",
+  "league": "Serie B",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.079,
+   3.395,
+   4.455
+  ],
+  "p": [
+   0.4802,
+   0.2961,
+   0.2237
+  ],
+  "p_score": 0.098,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
  "fdcouk-JPN-20261125-avispa-fukuoka-yokohama-f-marinos": {
   "away": "Yokohama F. Marinos",
   "confidence": "low",
@@ -12940,7 +14496,7 @@
   ],
   "p_score": 0.17,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "0-1"
  },
  "fdcouk-JPN-20261213-kyoto-chiba": {
@@ -12966,7 +14522,7 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "fdcouk-JPN-20261213-nagoya-grampus-mito": {
@@ -12992,7 +14548,7 @@
   ],
   "p_score": 0.144,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "1-0"
  },
  "fdcouk-JPN-20261213-okayama-kashiwa-reysol": {
@@ -13018,7 +14574,7 @@
   ],
   "p_score": 0.107,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "0-1"
  },
  "fdcouk-JPN-20261213-sanfrecce-hiroshima-kashima-antlers": {
@@ -13044,7 +14600,7 @@
   ],
   "p_score": 0.091,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "fdcouk-JPN-20261213-urawa-reds-kawasaki-frontale": {
@@ -13070,7 +14626,7 @@
   ],
   "p_score": 0.083,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "fdcouk-JPN-20261213-yokohama-f-marinos-v-varen-nagasaki": {
@@ -13096,7 +14652,7 @@
   ],
   "p_score": 0.111,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "1-0"
  },
  "fdcouk-MEX-20261126-monterrey-club-america": {
@@ -13434,7 +14990,7 @@
   ],
   "p_score": 0.089,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-NOR-20261128-bodo-glimt-kfum-oslo": {
@@ -13798,7 +15354,7 @@
   ],
   "p_score": 0.077,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "3-1"
  },
  "fdcouk-NOR-20261213-brann-aalesund": {
@@ -13824,7 +15380,7 @@
   ],
   "p_score": 0.067,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-NOR-20261213-fredrikstad-molde": {
@@ -13850,7 +15406,7 @@
   ],
   "p_score": 0.075,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "fdcouk-NOR-20261213-lillestrom-tromso": {
@@ -13876,7 +15432,7 @@
   ],
   "p_score": 0.085,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "fdcouk-NOR-20261213-rosenborg-kfum-oslo": {
@@ -13902,7 +15458,7 @@
   ],
   "p_score": 0.081,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "3-1"
  },
  "fdcouk-NOR-20261213-sandefjord-valerenga": {
@@ -13928,7 +15484,7 @@
   ],
   "p_score": 0.085,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-NOR-20261213-start-kristiansund": {
@@ -13954,7 +15510,7 @@
   ],
   "p_score": 0.095,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "fdcouk-NOR-20261213-viking-hamkam": {
@@ -13980,7 +15536,7 @@
   ],
   "p_score": 0.057,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "3-1"
  },
  "fdcouk-POL-20261128-slask-wroclaw-gks-katowice": {
@@ -14344,7 +15900,7 @@
   ],
   "p_score": 0.084,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "0-1"
  },
  "fdcouk-POL-20261212-wieczysta-krakow-radomiak-radom": {
@@ -14396,7 +15952,7 @@
   ],
   "p_score": 0.092,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "fdcouk-POL-20261213-gks-katowice-wisla": {
@@ -14422,7 +15978,7 @@
   ],
   "p_score": 0.085,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-POL-20261213-korona-kielce-jagiellonia": {
@@ -14448,7 +16004,7 @@
   ],
   "p_score": 0.095,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-0"
  },
  "fdcouk-POL-20261214-piast-gliwice-zaglebie": {
@@ -14474,7 +16030,7 @@
   ],
   "p_score": 0.116,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-0"
  },
  "fdcouk-ROU-20261128-corvinul-farul-constanta": {
@@ -14864,7 +16420,7 @@
   ],
   "p_score": 0.081,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "1-0"
  },
  "fdcouk-ROU-20261213-fc-rapid-bucuresti-uta-arad": {
@@ -14890,7 +16446,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-ROU-20261213-fc-voluntari-dinamo-bucuresti": {
@@ -14916,7 +16472,7 @@
   ],
   "p_score": 0.099,
   "pick": "away",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-2"
  },
  "fdcouk-ROU-20261214-otelul-petrolul": {
@@ -14942,7 +16498,7 @@
   ],
   "p_score": 0.155,
   "pick": "draw",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-1"
  },
  "fdcouk-SC0-20261124-hibernian-dundee": {
@@ -15334,6 +16890,58 @@
   "pick": "away",
   "predicted_at": "2026-12-06T13:44:46Z",
   "score": "1-2"
+ },
+ "fdcouk-SC0-20261213-hearts-motherwell": {
+  "away": "Motherwell",
+  "confidence": "high",
+  "date": "2026-12-13T15:00:00Z",
+  "div": "SC0",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Hearts",
+  "id": "fdcouk-SC0-20261213-hearts-motherwell",
+  "league": "Scottish Premiership",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.595,
+   4.939,
+   5.865
+  ],
+  "p": [
+   0.625,
+   0.2064,
+   0.1686
+  ],
+  "p_score": 0.091,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-SC2-20261212-east-kilbride-east-fife": {
+  "away": "East Fife",
+  "confidence": "high",
+  "date": "2026-12-12T17:30:00Z",
+  "div": "SC2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "East Kilbride",
+  "id": "fdcouk-SC2-20261212-east-kilbride-east-fife",
+  "league": "Scottish League One",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.462,
+   5.299,
+   7.842
+  ],
+  "p": [
+   0.6657,
+   0.225,
+   0.1093
+  ],
+  "p_score": 0.113,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "1-0"
  },
  "fdcouk-SP2-20261128-albacete-tenerife": {
   "away": "Tenerife",
@@ -15775,6 +17383,214 @@
   "p_score": 0.091,
   "pick": "home",
   "predicted_at": "2026-12-06T13:44:46Z",
+  "score": "2-1"
+ },
+ "fdcouk-SP2-20261212-las-palmas-celta-b": {
+  "away": "Celta B",
+  "confidence": "medium",
+  "date": "2026-12-12T20:00:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Las Palmas",
+  "id": "fdcouk-SP2-20261212-las-palmas-celta-b",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.682,
+   4.513,
+   5.436
+  ],
+  "p": [
+   0.5854,
+   0.2397,
+   0.1749
+  ],
+  "p_score": 0.099,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-SP2-20261212-oviedo-sociedad-b": {
+  "away": "Sociedad B",
+  "confidence": "medium",
+  "date": "2026-12-12T17:30:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Oviedo",
+  "id": "fdcouk-SP2-20261212-oviedo-sociedad-b",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.077,
+   3.665,
+   4.072
+  ],
+  "p": [
+   0.4839,
+   0.2681,
+   0.248
+  ],
+  "p_score": 0.094,
+  "pick": "home",
+  "predicted_at": "2026-12-12T17:10:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-SP2-20261213-cordoba-castellon": {
+  "away": "Castellon",
+  "confidence": "low",
+  "date": "2026-12-13T17:30:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Cordoba",
+  "id": "fdcouk-SP2-20261213-cordoba-castellon",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.715,
+   4.125,
+   2.569
+  ],
+  "p": [
+   0.3537,
+   0.2717,
+   0.3746
+  ],
+  "p_score": 0.081,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "fdcouk-SP2-20261213-eibar-sp-gijon": {
+  "away": "Sp Gijon",
+  "confidence": "medium",
+  "date": "2026-12-13T13:00:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Eibar",
+  "id": "fdcouk-SP2-20261213-eibar-sp-gijon",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.053,
+   3.68,
+   4.147
+  ],
+  "p": [
+   0.4789,
+   0.2882,
+   0.2329
+  ],
+  "p_score": 0.095,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-SP2-20261213-granada-girona": {
+  "away": "Girona",
+  "confidence": "low",
+  "date": "2026-12-13T15:15:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Granada",
+  "id": "fdcouk-SP2-20261213-granada-girona",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   3.052,
+   3.421,
+   2.631
+  ],
+  "p": [
+   0.3235,
+   0.3006,
+   0.3759
+  ],
+  "p_score": 0.085,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
+ },
+ "fdcouk-SP2-20261213-mallorca-burgos": {
+  "away": "Burgos",
+  "confidence": "medium",
+  "date": "2026-12-13T17:30:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Mallorca",
+  "id": "fdcouk-SP2-20261213-mallorca-burgos",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.786,
+   3.664,
+   5.986
+  ],
+  "p": [
+   0.5513,
+   0.2902,
+   0.1585
+  ],
+  "p_score": 0.134,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "fdcouk-SP2-20261213-valladolid-tenerife": {
+  "away": "Tenerife",
+  "confidence": "medium",
+  "date": "2026-12-13T20:00:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Valladolid",
+  "id": "fdcouk-SP2-20261213-valladolid-tenerife",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.94,
+   3.67,
+   4.718
+  ],
+  "p": [
+   0.5066,
+   0.2903,
+   0.2031
+  ],
+  "p_score": 0.104,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "fdcouk-SP2-20261214-eldense-andorra": {
+  "away": "Andorra",
+  "confidence": "low",
+  "date": "2026-12-14T19:30:00Z",
+  "div": "SP2",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Eldense",
+  "id": "fdcouk-SP2-20261214-eldense-andorra",
+  "league": "La Liga 2",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.563,
+   3.494,
+   3.089
+  ],
+  "p": [
+   0.394,
+   0.2784,
+   0.3276
+  ],
+  "p_score": 0.085,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-SWE-20261129-degerfors-orgryte": {
@@ -16268,7 +18084,7 @@
   ],
   "p_score": 0.088,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "fdcouk-SWZ-20261212-zurich-grasshoppers": {
@@ -16320,7 +18136,7 @@
   ],
   "p_score": 0.077,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-SWZ-20261213-luzern-servette": {
@@ -16346,7 +18162,7 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-SWZ-20261213-sion-basel": {
@@ -16372,7 +18188,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "fdcouk-T1-20261128-gaziantep-amedspor": {
@@ -16686,6 +18502,136 @@
   "pick": "home",
   "predicted_at": "2026-12-06T13:44:46Z",
   "score": "2-1"
+ },
+ "fdcouk-T1-20261213-fenerbahce-trabzonspor": {
+  "away": "Trabzonspor",
+  "confidence": "medium",
+  "date": "2026-12-13T16:00:00Z",
+  "div": "T1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Fenerbahce",
+  "id": "fdcouk-T1-20261213-fenerbahce-trabzonspor",
+  "league": "Turkish Super Lig",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.841,
+   4.653,
+   4.136
+  ],
+  "p": [
+   0.5418,
+   0.2178,
+   0.2404
+  ],
+  "p_score": 0.081,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-T1-20261213-goztep-konyaspor": {
+  "away": "Konyaspor",
+  "confidence": "medium",
+  "date": "2026-12-13T13:00:00Z",
+  "div": "T1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Goztep",
+  "id": "fdcouk-T1-20261213-goztep-konyaspor",
+  "league": "Turkish Super Lig",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.009,
+   3.715,
+   4.29
+  ],
+  "p": [
+   0.4952,
+   0.2743,
+   0.2305
+  ],
+  "p_score": 0.096,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-T1-20261213-kocaelispor-genclerbirligi": {
+  "away": "Genclerbirligi",
+  "confidence": "medium",
+  "date": "2026-12-13T10:30:00Z",
+  "div": "T1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Kocaelispor",
+  "id": "fdcouk-T1-20261213-kocaelispor-genclerbirligi",
+  "league": "Turkish Super Lig",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   1.82,
+   3.907,
+   5.141
+  ],
+  "p": [
+   0.5335,
+   0.2879,
+   0.1786
+  ],
+  "p_score": 0.117,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-0"
+ },
+ "fdcouk-T1-20261213-rizespor-buyuksehyr": {
+  "away": "Buyuksehyr",
+  "confidence": "low",
+  "date": "2026-12-13T13:00:00Z",
+  "div": "T1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Rizespor",
+  "id": "fdcouk-T1-20261213-rizespor-buyuksehyr",
+  "league": "Turkish Super Lig",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   2.234,
+   4.344,
+   3.103
+  ],
+  "p": [
+   0.4374,
+   0.2505,
+   0.3121
+  ],
+  "p_score": 0.082,
+  "pick": "home",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "2-1"
+ },
+ "fdcouk-T1-20261214-gaziantep-besiktas": {
+  "away": "Besiktas",
+  "confidence": "high",
+  "date": "2026-12-14T17:00:00Z",
+  "div": "T1",
+  "first_predicted_at": "2026-12-12T17:10:22Z",
+  "home": "Gaziantep",
+  "id": "fdcouk-T1-20261214-gaziantep-besiktas",
+  "league": "Turkish Super Lig",
+  "margin": 1,
+  "model_version": "bivariate-dc-xg-elo-v3.1-odds-anchor",
+  "odds": [
+   6.214,
+   5.489,
+   1.522
+  ],
+  "p": [
+   0.1483,
+   0.2073,
+   0.6444
+  ],
+  "p_score": 0.095,
+  "pick": "away",
+  "predicted_at": "2026-12-13T08:37:22Z",
+  "score": "1-2"
  },
  "fdcouk-USA-20261125-san-jose-earthquakes-houston-dynamo": {
   "away": "Houston Dynamo",
@@ -17048,7 +18994,7 @@
   ],
   "p_score": 0.092,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "fdcouk-USA-20261213-vancouver-whitecaps-st-louis-city": {
@@ -17074,7 +19020,7 @@
   ],
   "p_score": 0.097,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-12T17:10:22Z",
   "score": "2-1"
  },
  "oddsapi-0ae48d3e3c8b8418a16ce740bea526a8": {
@@ -17122,7 +19068,7 @@
   ],
   "p_score": 0.113,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-0"
  },
  "oddsapi-125a811d4892638eccd0ef01051664c9": {
@@ -17170,7 +19116,7 @@
   ],
   "p_score": 0.087,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "oddsapi-1abbe02767589722b5de92e94e96429d": {
@@ -17270,7 +19216,7 @@
   ],
   "p_score": 0.137,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "1-0"
  },
  "oddsapi-250ed6ff49707e9c39e57916d695d6e7": {
@@ -17292,7 +19238,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "oddsapi-29b7977e60b22e9a6f53559a55d5c4e9": {
@@ -17418,7 +19364,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "oddsapi-3ee2bf8a6fa6add543f64ac3e9813976": {
@@ -17596,7 +19542,7 @@
   ],
   "p_score": 0.094,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "oddsapi-53c0f3973337086defe6726f48f1cd98": {
@@ -17722,7 +19668,7 @@
   ],
   "p_score": 0.098,
   "pick": "home",
-  "predicted_at": "2026-12-11T17:49:37Z",
+  "predicted_at": "2026-12-13T08:37:22Z",
   "score": "2-1"
  },
  "oddsapi-7a3ee787c3b9e721e3198a75f1c73f6c": {
